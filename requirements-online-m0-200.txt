@@ -1,0 +1,3 @@
+# Install a PyTorch wheel that matches the host CUDA driver separately.
+numpy>=1.26
+scipy>=1.11

@@ -1,0 +1,6 @@
+[project]
+name = "flash-van-mpvan"
+version = "0.1.0"
+description = "WPE shared-temperature VAN and ensemble MH-adaptive MIS"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch", "matplotlib"]

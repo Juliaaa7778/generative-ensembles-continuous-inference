@@ -1,0 +1,41 @@
+{
+  "method": "Kac-Ward log determinant; five-point second derivative",
+  "h": 0.0001,
+  "small_lattice": [
+    {
+      "beta": 0.1,
+      "enumeration": 0.013729504778586605,
+      "finite_difference": 0.013729505063706269,
+      "analytic": 0.013729504778586605
+    },
+    {
+      "beta": 0.44,
+      "enumeration": 0.34430832778748827,
+      "finite_difference": 0.3443083361110699,
+      "analytic": 0.34430832778748827
+    },
+    {
+      "beta": 1.0,
+      "enumeration": 0.3008254329613433,
+      "finite_difference": 0.3008253679081673,
+      "analytic": 0.30082543296134756
+    }
+  ],
+  "sizes": {
+    "16": {
+      "points": 289,
+      "seconds": 9.857597589492798,
+      "max_step_difference": 1.3276417002577867e-07
+    },
+    "32": {
+      "points": 289,
+      "seconds": 52.8342502117157,
+      "max_step_difference": 1.184237892887241e-07
+    },
+    "64": {
+      "points": 289,
+      "seconds": 334.14977407455444,
+      "max_step_difference": 1.0871345490492956e-07
+    }
+  }
+}

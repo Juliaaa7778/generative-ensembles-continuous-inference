@@ -1,0 +1,6 @@
+# Rendered locally with Python 3.9.6; Python 3.10/3.11 also supported.
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.4
+pandas==2.2.3
+networkx==3.2.1

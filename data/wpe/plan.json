@@ -1,0 +1,12 @@
+{
+  "training_seed": 11,
+  "extra_steps": 4000,
+  "training_objective": "on-policy variational reverse KL",
+  "forward_KL": false,
+  "exact_reference_in_training": false,
+  "checkpoint_rule": "last step",
+  "n_eval": 360000,
+  "sampling_repetitions": 1,
+  "bootstrap": 200,
+  "original_files_modified": false
+}

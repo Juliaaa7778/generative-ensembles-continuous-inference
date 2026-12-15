@@ -1,0 +1,1279 @@
+{
+  "ising16-obc": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "16",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L16.txt",
+          "--seed",
+          "11",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "20000",
+          "--annealing_steps",
+          "15000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L16_observables_2",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "build_sample_pool_ddp.py",
+          "--model_path",
+          "out/L16_observables_2/L16_OBC_multitemp_seed11_final.pt",
+          "--device",
+          "cuda:{gpu}",
+          "--samples_per_beta",
+          "30000",
+          "--batch_size",
+          "1000",
+          "--output",
+          "out/L16_observables_2/570000-sample_pool.npz",
+          "--boundary",
+          "OBC",
+          "--z2",
+          "--L",
+          "16"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "kacward-specific-heat.py",
+          "--pool_path",
+          "out/L16_observables_2/570000-sample_pool.npz",
+          "--L",
+          "16",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L16_observables_2",
+          "--kacward_path",
+          "{root}data/references/historical/obc_cv_L16_0.0001.txt",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L16.txt"
+        ]
+      }
+    ]
+  },
+  "ising32-obc": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "32",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L32.txt",
+          "--seed",
+          "7",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "10000",
+          "--annealing_steps",
+          "8000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L32_observables",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "build_sample_pool_ddp.py",
+          "--model_path",
+          "out/L32_observables/L32_OBC_multitemp_seed7_final.pt",
+          "--device",
+          "cuda:{gpu}",
+          "--samples_per_beta",
+          "20000",
+          "--batch_size",
+          "1000",
+          "--output",
+          "out/L32_observables/sample_pool.npz",
+          "--boundary",
+          "OBC",
+          "--z2",
+          "--L",
+          "32"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "kacward-specific-heat.py",
+          "--pool_path",
+          "out/L32_observables/sample_pool.npz",
+          "--L",
+          "32",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L32_observables",
+          "--kacward_path",
+          "{root}data/references/historical/obc_cv_L32_0.0001.txt",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L32.txt"
+        ]
+      }
+    ]
+  },
+  "ising64-obc": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "64",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L64.txt",
+          "--seed",
+          "11",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "20000",
+          "--annealing_steps",
+          "15000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L64_observables_2",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "build_sample_pool_ddp.py",
+          "--model_path",
+          "out/L64_observables_2/L64_OBC_multitemp_seed11_final.pt",
+          "--device",
+          "cuda:{gpu}",
+          "--samples_per_beta",
+          "10000",
+          "--batch_size",
+          "1000",
+          "--output",
+          "out/L64_observables_2/sample_pool.npz",
+          "--boundary",
+          "OBC",
+          "--z2",
+          "--L",
+          "64"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "{root}/scripts/zero_free_energy.py",
+          "--pool_path",
+          "out/L64_observables_2/sample_pool.npz",
+          "--L",
+          "64",
+          "--boundary",
+          "OBC",
+          "--device",
+          "cpu",
+          "--seed",
+          "11",
+          "--out_dir",
+          "out/L64_observables_2"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "kacward-specific-heat.py",
+          "--pool_path",
+          "out/L64_observables_2/sample_pool.npz",
+          "--L",
+          "64",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L64_observables_2",
+          "--kacward_path",
+          "{root}data/references/historical/obc_cv_L64_0.0001.txt",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L64.txt"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "fixed_observables.py",
+          "--pool_path",
+          "out/L64_observables_2/sample_pool.npz",
+          "--L",
+          "64",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L64_observables_2"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "fixed_ess.py",
+          "--pool_path",
+          "out/L64_observables_2/sample_pool.npz",
+          "--L",
+          "64",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L64_observables_2"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "uniform_ess.py",
+          "--pool_path",
+          "out/L64_observables_2/sample_pool.npz",
+          "--L",
+          "64",
+          "--device",
+          "cpu",
+          "--out_dir",
+          "out/L64_observables_2"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/alpha_map.py",
+          "--pool",
+          "experiments/flash_van/out/L64_observables_2/sample_pool.npz",
+          "--out",
+          "experiments/flash_van/out/L64_observables_2/alpha_matrix.txt"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/zero_bootstrap.py",
+          "--tag",
+          "L64_OBC"
+        ]
+      }
+    ]
+  },
+  "ising64-obc-seed7": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "64",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L64.txt",
+          "--seed",
+          "7",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "20000",
+          "--annealing_steps",
+          "15000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L64_observables_3",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ]
+  },
+  "ising64-obc-seed25": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "64",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L64.txt",
+          "--seed",
+          "25",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "20000",
+          "--annealing_steps",
+          "15000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L64_observables_4",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ]
+  },
+  "ising64-obc-seed24": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "64",
+          "--boundary",
+          "OBC",
+          "--betas_file",
+          "{root}/configs/obc_selected_betas_L64.txt",
+          "--seed",
+          "24",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "20000",
+          "--annealing_steps",
+          "15000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--eval_observables",
+          "--out_dir",
+          "out/L64_observables_5",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ]
+  },
+  "ising16-pbc": {
+    "train": [
+      {
+        "cwd": "experiments/ising2d_original",
+        "argv": [
+          "{python}",
+          "train_observables.py",
+          "--L",
+          "16",
+          "--boundary",
+          "PBC",
+          "--betas_file",
+          "{root}/configs/pbc_selected_betas_L16.txt",
+          "--seed",
+          "7",
+          "--total_batch_size",
+          "2000",
+          "--num_steps",
+          "10000",
+          "--annealing_steps",
+          "10000",
+          "--warmup_steps",
+          "2000",
+          "--scheduler",
+          "--optimizer",
+          "muon",
+          "--eval_samples",
+          "100000",
+          "--out_dir",
+          "out/L16_pbc_observables",
+          "--cuda",
+          "{gpu}"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/ising2d_original",
+        "argv": [
+          "{python}",
+          "build_sample_pool.py",
+          "--model_path",
+          "out/L16_pbc_observables/L16_PBC_multitemp_seed7_final.pt",
+          "--device",
+          "cuda:{gpu}",
+          "--samples_per_beta",
+          "10000",
+          "--batch_size",
+          "1000",
+          "--output",
+          "out/L16_pbc_observables/sample_pool_pbc.npz",
+          "--boundary",
+          "PBC",
+          "--z2",
+          "--L",
+          "16"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/ising2d_original",
+        "argv": [
+          "{python}",
+          "{root}/scripts/zero_free_energy.py",
+          "--pool_path",
+          "out/L16_pbc_observables/sample_pool_pbc.npz",
+          "--L",
+          "16",
+          "--boundary",
+          "PBC",
+          "--device",
+          "cpu",
+          "--seed",
+          "11",
+          "--out_dir",
+          "out/L16_pbc_observables"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/zero_bootstrap.py",
+          "--tag",
+          "L16_PBC"
+        ]
+      }
+    ]
+  },
+  "field2d": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "train_field.py",
+          "--L",
+          "16",
+          "--boundary",
+          "OBC",
+          "--anchors_file",
+          "{root}/configs/field2d_anchors.txt",
+          "--total_batch_size",
+          "2200",
+          "--num_steps",
+          "16000",
+          "--annealing_steps",
+          "4000",
+          "--optimizer",
+          "muon",
+          "--scheduler",
+          "--warmup_steps",
+          "2000",
+          "--eval_samples",
+          "40000",
+          "--eval_batch_size",
+          "2000",
+          "--seed",
+          "11",
+          "--cuda",
+          "{gpu}",
+          "--out_dir",
+          "out/field_L16_fisher"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "build_pool_field.py",
+          "--model_path",
+          "out/field_L16_fisher/FIELD_L16_OBC_seed11_final.pt",
+          "--samples_per_anchor",
+          "40000",
+          "--batch_size",
+          "1000",
+          "--device",
+          "cuda:{gpu}",
+          "--output",
+          "out/field_L16_fisher/pool_L16_OBC.npz"
+        ]
+      }
+    ],
+    "reference": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "make_exact.py",
+          "--out",
+          "out/exact_L16_OBC_grid.npz",
+          "--workers",
+          "{workers}"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "make_exact.py",
+          "--out",
+          "out/exact_L16_OBC_dense.npz",
+          "--workers",
+          "{workers}",
+          "--targets_file",
+          "{root}/configs/field2d_dense_targets.txt"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "amis_plane_ess.py",
+          "--pool_path",
+          "out/field_L16_fisher/pool_L16_OBC.npz",
+          "--mh_steps",
+          "40000",
+          "--n_boot",
+          "200",
+          "--seed",
+          "0",
+          "--exact_cache",
+          "out/exact_L16_OBC_grid.npz",
+          "--out_prefix",
+          "out/field_L16_fisher/plane_mh_ess"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "amis_plane_ess.py",
+          "--pool_path",
+          "out/field_L16_fisher/pool_L16_OBC.npz",
+          "--mh_steps",
+          "40000",
+          "--n_boot",
+          "200",
+          "--seed",
+          "0",
+          "--exact_cache",
+          "out/exact_L16_OBC_grid.npz",
+          "--out_prefix",
+          "out/field_L16_fisher/plane_uni_ess",
+          "--uniform_alpha"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "amis_plane_ess.py",
+          "--pool_path",
+          "out/field_L16_fisher/pool_L16_OBC.npz",
+          "--mh_steps",
+          "40000",
+          "--n_boot",
+          "200",
+          "--seed",
+          "0",
+          "--exact_cache",
+          "out/exact_L16_OBC_dense.npz",
+          "--out_prefix",
+          "out/field_L16_fisher/field_dense_mh",
+          "--targets_file",
+          "{root}/configs/field2d_dense_targets.txt"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "extend_field_response.py"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "field_ess_full_bootstrap.py",
+          "--mode",
+          "2d",
+          "--pool",
+          "{root}/experiments/flash_van_field2/out/field_L16_fisher/pool_L16_OBC.npz",
+          "--grid",
+          "{root}/data/field2d/plane_mh_ess_plane.txt",
+          "--library",
+          "field_ess_kernels.so",
+          "--out",
+          "out/ess_bootstrap_2d",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}"
+        ]
+      }
+    ]
+  },
+  "field3d": {
+    "bootstrap": [
+      {
+        "cwd": "experiments/flash_van_field2",
+        "argv": [
+          "{python}",
+          "field_ess_full_bootstrap.py",
+          "--mode",
+          "3d",
+          "--pool",
+          "{root}/experiments/flash_van/ising3d/out/field_pool_seed20261011.npz",
+          "--grid",
+          "{root}/data/field3d/plane.json",
+          "--library",
+          "field_ess_kernels.so",
+          "--out",
+          "out/ess_bootstrap_3d",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}"
+        ]
+      }
+    ],
+    "train": [
+      {
+        "cwd": "experiments/flash_van/ising3d",
+        "argv": [
+          "{python}",
+          "train_ising3d.py",
+          "--L",
+          "4",
+          "--boundary",
+          "PBC",
+          "--anchors_file",
+          "{root}/configs/anchors_L4_field.txt",
+          "--total_batch_size",
+          "2800",
+          "--num_steps",
+          "12000",
+          "--anneal_steps",
+          "3000",
+          "--optimizer",
+          "adam",
+          "--seed",
+          "11",
+          "--device",
+          "cuda:{gpu}",
+          "--out_dir",
+          "out/L4_field"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van/ising3d",
+        "argv": [
+          "{python}",
+          "cache_3d_field_pool.py",
+          "--out",
+          "out/field_pool_seed20261011.npz",
+          "--device",
+          "cuda:{gpu}"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van/ising3d",
+        "argv": [
+          "{python}",
+          "amis_3d_field.py",
+          "--ckpt",
+          "out/L4_field/model.pt",
+          "--n_per_anchor",
+          "4000",
+          "--batch",
+          "2000",
+          "--n_mcmc",
+          "92000",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out",
+          "out/amis_L4_field2d.json"
+        ]
+      }
+    ],
+    "reference": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/reference_3d_field.py"
+        ]
+      }
+    ]
+  },
+  "xy": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "train_xy.py",
+          "--L",
+          "16",
+          "--betas_file",
+          "{root}/configs/xy_L16_anchors.txt",
+          "--seed",
+          "11",
+          "--total_batch_size",
+          "1000",
+          "--num_steps",
+          "12000",
+          "--annealing_steps",
+          "0",
+          "--optimizer",
+          "muon",
+          "--scheduler",
+          "--warmup_steps",
+          "1500",
+          "--cuda",
+          "{gpu}",
+          "--out_dir",
+          "out/xy_L16_main"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "build_pool_xy.py",
+          "--model_path",
+          "out/xy_L16_main/XY_L16_PBC_seed11_final.pt",
+          "--device",
+          "cuda:{gpu}",
+          "--samples_per_beta",
+          "10000",
+          "--batch_size",
+          "500",
+          "--output",
+          "out/xy_L16_main/xy_sample_pool.npz"
+        ]
+      }
+    ],
+    "reference": [
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_mcmc.py",
+          "--L",
+          "16",
+          "--ti_only",
+          "--ti_grid",
+          "161",
+          "--chains",
+          "4096",
+          "--therm",
+          "3000",
+          "--meas",
+          "12000",
+          "--blocks",
+          "40",
+          "--overrelax",
+          "1",
+          "--shard",
+          "0",
+          "--nshard",
+          "5",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out_prefix",
+          "out/xy_L16"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_mcmc.py",
+          "--L",
+          "16",
+          "--ti_only",
+          "--ti_grid",
+          "161",
+          "--chains",
+          "4096",
+          "--therm",
+          "3000",
+          "--meas",
+          "12000",
+          "--blocks",
+          "40",
+          "--overrelax",
+          "1",
+          "--shard",
+          "1",
+          "--nshard",
+          "5",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out_prefix",
+          "out/xy_L16"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_mcmc.py",
+          "--L",
+          "16",
+          "--ti_only",
+          "--ti_grid",
+          "161",
+          "--chains",
+          "4096",
+          "--therm",
+          "3000",
+          "--meas",
+          "12000",
+          "--blocks",
+          "40",
+          "--overrelax",
+          "1",
+          "--shard",
+          "2",
+          "--nshard",
+          "5",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out_prefix",
+          "out/xy_L16"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_mcmc.py",
+          "--L",
+          "16",
+          "--ti_only",
+          "--ti_grid",
+          "161",
+          "--chains",
+          "4096",
+          "--therm",
+          "3000",
+          "--meas",
+          "12000",
+          "--blocks",
+          "40",
+          "--overrelax",
+          "1",
+          "--shard",
+          "3",
+          "--nshard",
+          "5",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out_prefix",
+          "out/xy_L16"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_mcmc.py",
+          "--L",
+          "16",
+          "--ti_only",
+          "--ti_grid",
+          "161",
+          "--chains",
+          "4096",
+          "--therm",
+          "3000",
+          "--meas",
+          "12000",
+          "--blocks",
+          "40",
+          "--overrelax",
+          "1",
+          "--shard",
+          "4",
+          "--nshard",
+          "5",
+          "--seed",
+          "0",
+          "--device",
+          "cuda:{gpu}",
+          "--out_prefix",
+          "out/xy_L16"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "merge_ti.py",
+          "--prefix",
+          "out/xy_L16",
+          "--L",
+          "16",
+          "--out",
+          "out/xy_L16_ti_reference.txt"
+        ]
+      }
+    ],
+    "evaluate": [
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "amis_xy.py",
+          "--pool_path",
+          "out/xy_L16_main/xy_sample_pool.npz",
+          "--L",
+          "16",
+          "--n_targets",
+          "100",
+          "--beta_min",
+          "0.4",
+          "--beta_max",
+          "2",
+          "--n_mcmc_steps",
+          "200000",
+          "--n_boot",
+          "500",
+          "--ti_reference",
+          "out/xy_L16_ti_reference.txt",
+          "--out_prefix",
+          "out/xy_L16_main/amis"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": "experiments/flash_van_xy",
+        "argv": [
+          "{python}",
+          "xy_bootstrap_relative_error_20261011.py"
+        ]
+      }
+    ]
+  },
+  "fa": {
+    "train": [
+      {
+        "cwd": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src",
+        "argv": [
+          "{python}",
+          "train_matched.py",
+          "--architecture",
+          "mlp",
+          "--out",
+          "../mlp_seed_2026101201",
+          "--steps",
+          "3000",
+          "--forward-steps",
+          "0",
+          "--batch",
+          "256",
+          "--field-chunk",
+          "512",
+          "--seed",
+          "2026101201",
+          "--device",
+          "cuda:{gpu}"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src",
+        "argv": [
+          "{python}",
+          "train_matched.py",
+          "--architecture",
+          "mlp",
+          "--out",
+          "../mlp_seed_2026101201",
+          "--steps",
+          "6000",
+          "--forward-steps",
+          "0",
+          "--batch",
+          "256",
+          "--field-chunk",
+          "512",
+          "--seed",
+          "2026101201",
+          "--device",
+          "cuda:{gpu}",
+          "--resume"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/fa_pool.py",
+          "--device",
+          "cuda:{gpu}"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": "experiments/flash_van/KCM_SCGF_demo",
+        "argv": [
+          "{python}",
+          "kcm_joint_bootstrap.py",
+          "--pool",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101211/trajectory_pool.npz",
+          "--out",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101211",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}",
+          "--seed",
+          "2026101211"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van/KCM_SCGF_demo",
+        "argv": [
+          "{python}",
+          "kcm_joint_bootstrap.py",
+          "--pool",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101212/trajectory_pool.npz",
+          "--out",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101212",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}",
+          "--seed",
+          "2026101212"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van/KCM_SCGF_demo",
+        "argv": [
+          "{python}",
+          "kcm_joint_bootstrap.py",
+          "--pool",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101213/trajectory_pool.npz",
+          "--out",
+          "{root}/experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/final_mlp6000/seed_2026101213",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}",
+          "--seed",
+          "2026101213"
+        ]
+      },
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/assemble_fa.py"
+        ]
+      }
+    ],
+    "reference": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/reference_fa.py"
+        ]
+      }
+    ]
+  },
+  "wpe": {
+    "prepare": [
+      {
+        "cwd": "experiments/flash_van_mpvan",
+        "argv": [
+          "{python}",
+          "run.py",
+          "prepare",
+          "--out",
+          "runs/instance0",
+          "--instance-seed",
+          "0"
+        ]
+      }
+    ],
+    "train": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/wpe_train.py",
+          "--device",
+          "cuda:{gpu}"
+        ]
+      }
+    ],
+    "pool": [
+      {
+        "cwd": ".",
+        "argv": [
+          "{python}",
+          "scripts/wpe_train.py",
+          "--device",
+          "cuda:{gpu}",
+          "--pool-only"
+        ]
+      }
+    ],
+    "bootstrap": [
+      {
+        "cwd": "experiments/flash_van_mpvan",
+        "argv": [
+          "{python}",
+          "wpe_bootstrap_20261013.py",
+          "--pool",
+          "runs/figure_single360k_20261013/warm/extended_pool.npz",
+          "--region",
+          "warm",
+          "--out",
+          "runs/figure_single360k_20261013/warm/bootstrap",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}"
+        ]
+      },
+      {
+        "cwd": "experiments/flash_van_mpvan",
+        "argv": [
+          "{python}",
+          "wpe_bootstrap_20261013.py",
+          "--pool",
+          "runs/figure_single360k_20261013/cold/extended_pool.npz",
+          "--region",
+          "cold",
+          "--out",
+          "runs/figure_single360k_20261013/cold/bootstrap",
+          "--n-boot",
+          "200",
+          "--workers",
+          "{workers}"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "region": "warm",
+  "n_boot": 200,
+  "mh_seed": 2026101331,
+  "pool_seed": 2026101311,
+  "n_eval_pool": 360000,
+  "n_reallocated_entries": 360000,
+  "mh_steps": 360000,
+  "burnin": 0,
+  "n_anchor": 4,
+  "samples_per_anchor": 90000,
+  "models": [
+    {
+      "checkpoint": "archive-source/flash_van_mpvan/runs/figure_single360k_20261013/warm/extended/final.pt",
+      "seed": 11,
+      "step": 4000
+    }
+  ],
+  "pool_sha256": "28ee3622e8116a1312390b2e8a3ea4af1a29a4817c2bc3ffee2837f67eb201a9",
+  "resampling": "within anchor blocks jointly across targets, rerun MH, reallocate by dwell counts, adaptive denominator",
+  "trained_network_fixed": true,
+  "sampling_repetitions": 1,
+  "smoothing": false,
+  "ci": "pointwise 95% percentile, reference fixed, conditional on frozen trained network",
+  "relative_error_ci": "2.5 and 97.5 percentiles of absolute relative deviations from exact reference",
+  "median_relerr": 6.281717954190705e-06,
+  "max_relerr": 3.3395049329261156e-05,
+  "elapsed_seconds": 37.37968745455146
+}

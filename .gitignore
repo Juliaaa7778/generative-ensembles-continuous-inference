@@ -1,0 +1,45 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+
+# Secrets and private machine configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.ssh/
+
+# Model checkpoints and generated pools
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.model
+*.npy
+!data/zero_field/isinglnZ.npy
+sample_pool*.npz
+*sample_pool*.npz
+*pool*.npz
+*fresh_pilot*.npz
+*trajectory_pool*.npz
+*baseline_pool*.npz
+*extended_pool*.npz
+reproduction-runs/
+assets/
+
+# Temporary outputs and logs
+*.log
+*.tmp
+*.lock
+experiments/**/out/
+experiments/**/runs/
+experiments/**/output/
+experiments/**/architecture_comparison_20261012/*seed*/
+experiments/**/architecture_comparison_20261012/final_mlp6000/

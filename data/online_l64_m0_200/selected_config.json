@@ -1,0 +1,43 @@
+{
+  "phase1_validated": true,
+  "m0": 5000,
+  "gamma": 0.0,
+  "S": 69000,
+  "K": 69,
+  "selection": "single global configuration maximizing mean held-out continuous ESS/S among empirical-screen-pass candidates",
+  "screen": "mean(pilot ESS/S - held-out ESS/S)<=0.02, and critical minimum no more than 0.02 below same-gamma m0=5000 reference",
+  "validation_reuse_note": "Held-out half is used for hyperparameter selection; independent future online samples are the final test. No claim of proven absence of overfitting.",
+  "best": {
+    "m0": 5000,
+    "formula": "alpha_opt",
+    "gamma": 0.0,
+    "ess_mean": 0.958199480485728,
+    "ess_min": 0.684348397783038,
+    "critical_mean": 0.7187375721425587,
+    "critical_min": 0.684348397783038,
+    "nearest_beta_c": 0.4363636363636364,
+    "nearest_ess": 0.7252034148339606,
+    "discrete_ess_mean": 0.9581995996825836,
+    "active_mean": 2.55,
+    "active_max": 5,
+    "predicted_absolute_ess": 66115.77237809826,
+    "offline_mean_ess": 33094.62141202224,
+    "ratio_of_mean_absolute_ess": 1.9977799883240384,
+    "mean_paired_absolute_ess_ratio": 2.0277532420056565,
+    "pilot_eval_optimism": 0.0014592816331256842,
+    "pilot_eval_optimism_max": 0.08133303336972875,
+    "rounding_loss_pct_mean": -1.2339121395916362e-05,
+    "empirical_overfit_screen": true,
+    "mm_converged_targets": 0
+  },
+  "eta": {
+    "pilot_seconds_estimate": 6681.523565761745,
+    "target_seconds_estimate_mean": 122.12739307818897,
+    "gpu_one_seconds": 18894.262873580643,
+    "gpu_two_seconds": 12797.042880618199,
+    "assumption": "linear extrapolation from historical S=20700 CUDA timing; pilot generated once before shards; excludes CPU optimization/bootstrap, I/O and queue; new fresh pilot may change active counts",
+    "generation_ms_per_sample": 1.0928955731610506,
+    "likelihood_ms_per_sample_per_anchor": 0.2652075636812753,
+    "cpu_phase1_seconds_total": 1411.486320257187
+  }
+}

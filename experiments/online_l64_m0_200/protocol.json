@@ -1,0 +1,21 @@
+{
+  "experiment": "L64 OBC Online TA-MIS, m0=200 per reference state",
+  "runner": "experiments/online_l64_m0_200/run_online_m0_200.sh",
+  "reference_data": "data/online_l64_m0_200/reference.npz",
+  "comparison_data": "data/online_l64_m0_200/baselines.csv",
+  "checkpoint": "supplied by the user at runtime and kept outside Git",
+  "reference_states": 69,
+  "pilot_per_reference_state": 200,
+  "pilot_total": 13800,
+  "target_count": 100,
+  "target_grid": "linspace(0.1, 1.0, 100)",
+  "evaluation_budget_per_target": 69000,
+  "mm_iterations": 100,
+  "gamma": 0.0,
+  "bootstrap_replicates_per_target": 400,
+  "pilot_and_evaluation_independent": true,
+  "new_model_training": false,
+  "resume_marker": "reproduction-runs/fig3_m0_200/online/targets/target_NNN.json",
+  "GPU_ids_are_user_supplied_and_idle_checked": true,
+  "all_new_outputs_are_outside_tracked_inputs": true
+}

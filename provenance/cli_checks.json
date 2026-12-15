@@ -1,0 +1,142 @@
+[
+  {
+    "script": "experiments/flash_van/train_observables.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/build_sample_pool_ddp.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/kacward-specific-heat.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/fixed_observables.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/fixed_ess.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/uniform_ess.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "scripts/zero_bootstrap.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/ising2d_original/train_observables.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/ising2d_original/build_sample_pool.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_field2/train_field.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_field2/build_pool_field.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_field2/make_exact.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_field2/amis_plane_ess.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_field2/field_ess_full_bootstrap.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/ising3d/train_ising3d.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/ising3d/cache_3d_field_pool.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/ising3d/amis_3d_field.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_xy/train_xy.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_xy/build_pool_xy.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_xy/xy_mcmc.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_xy/merge_ti.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_xy/amis_xy.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/train_matched.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "scripts/fa_pool.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van/KCM_SCGF_demo/kcm_joint_bootstrap.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_mpvan/run.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "scripts/wpe_train.py",
+    "returncode": 0,
+    "stderr": ""
+  },
+  {
+    "script": "experiments/flash_van_mpvan/wpe_bootstrap_20261013.py",
+    "returncode": 0,
+    "stderr": ""
+  }
+]

@@ -1,0 +1,55 @@
+[project]
+name = "pykacward"
+version = "0.1.0"
+description = "Exact autoregressive sampling of planar Ising spin glasses via the Kac--Ward theory"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "networkx",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+# GPU backend (batched_sample(device=...)): torch is imported lazily inside the
+# device path only, so a plain CPU install stays torch-free.
+gpu = ["torch>=2.11.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pykacward"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort (Crucial for replacing your previous isort setup)
+    "UP", # pyupgrade (Automatically upgrades syntax for modern Python versions)
+]
+ignore = ["F401", "F841"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.9",
+]

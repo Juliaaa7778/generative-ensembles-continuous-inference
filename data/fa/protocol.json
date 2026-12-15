@@ -1,0 +1,18 @@
+{
+  "checkpoint": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/mlp_seed_2026101201/checkpoint_reverse_06000.pt",
+  "sha256": "7ffade425c90dba5adda07a387f6f8ceef1e73a85b17dc5c74325c547ae4658e",
+  "training_steps": 6000,
+  "forward_steps": 0,
+  "training_seed": 2026101201,
+  "training_seed_replicates": 1,
+  "pool_seeds": [
+    2026101211,
+    2026101212,
+    2026101213
+  ],
+  "n_per_anchor": 10000,
+  "target_points": 81,
+  "n_boot_per_pool": 200,
+  "aggregate": "mean across three independent trajectory pools; pair independently bootstrapped pools by replicate index",
+  "uncertainty": "fixed-network full-pipeline within-anchor bootstrap, not training-seed variation"
+}

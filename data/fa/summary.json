@@ -1,0 +1,77 @@
+{
+  "checkpoint": "MLP reverse 6000",
+  "forward_kl": false,
+  "training_seeds": 1,
+  "pool_seeds": [
+    2026101211,
+    2026101212,
+    2026101213
+  ],
+  "n_per_anchor": 10000,
+  "n_anchors": 21,
+  "trajectories_per_pool": 210000,
+  "mh_steps": 210000,
+  "target_points": 81,
+  "bootstrap_per_pool": 200,
+  "mean_ess": [
+    0.4800783040689482,
+    0.07538098756425754
+  ],
+  "min_ess": [
+    0.2780016513930183,
+    0.03058821858805369
+  ],
+  "error_median": [
+    1.182804338621203e-05,
+    1.0365607332352657e-05
+  ],
+  "error_max": [
+    3.1377696551688075e-05,
+    3.166197853158108e-05
+  ],
+  "individual_pool_min_ess": [
+    [
+      0.30259801820401416,
+      0.031203182085486673
+    ],
+    [
+      0.2588236714955735,
+      0.030764334285421586
+    ],
+    [
+      0.21796740230238285,
+      0.029797139393252813
+    ]
+  ],
+  "individual_pool_mean_ess": [
+    [
+      0.4811083690638149,
+      0.07634199450616064
+    ],
+    [
+      0.4858393595795912,
+      0.07458121392845853
+    ],
+    [
+      0.4732871835634391,
+      0.07521975425815336
+    ]
+  ],
+  "individual_pool_max_error": [
+    [
+      4.859921645466817e-05,
+      3.5878396011126226e-05
+    ],
+    [
+      6.639549004860759e-05,
+      4.9909445321138356e-05
+    ],
+    [
+      6.465186789072226e-05,
+      5.3657165351302174e-05
+    ]
+  ],
+  "both_panels_share_all_data": true,
+  "ci_scope": "fixed trained network, percentile bootstrap of mean over three independent trajectory pools",
+  "smoothing": false
+}

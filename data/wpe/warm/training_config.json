@@ -1,0 +1,42 @@
+{
+  "model": {
+    "n": 20,
+    "beta_bins": 4,
+    "token_dim": 16,
+    "pos_dim": 48,
+    "layers": 2,
+    "heads": 4,
+    "z2": true
+  },
+  "train": {
+    "steps": 4000,
+    "anneal_steps": 0,
+    "start_beta": 0.25,
+    "batch_per_anchor": 256,
+    "lr": 5e-05,
+    "min_lr": 1e-05,
+    "clip_grad": 1.0,
+    "eval_every": 500,
+    "eval_samples": 8192,
+    "log_every": 100,
+    "early_stop": false,
+    "patience": 8,
+    "min_post_anneal": 3000,
+    "device": "cuda:0",
+    "seed": 11
+  },
+  "betas": [
+    0.25,
+    0.7712713461183311,
+    1.441091700758641,
+    2.0
+  ],
+  "instance_hash": "23ad5e99abbbc5ecf25fffba94ff1c6b28826525ebee82fe2a11d96a7fa50aab",
+  "parameters": 92834,
+  "torch": "2.6.0+cu126",
+  "cuda": "12.6",
+  "physical_gpu_visibility": "3",
+  "initial_checkpoint": "archive-source/flash_van_mpvan/runs/ensemble_v1/warm/seed11/final.pt",
+  "optimizer_restarted": true,
+  "parent_step": 5000
+}

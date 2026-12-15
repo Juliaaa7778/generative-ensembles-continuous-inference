@@ -1,0 +1,8 @@
+# Python 3.11; install torch 2.6.0 with the appropriate CUDA wheel for your host.
+torch==2.6.0
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+pandas==3.0.0
+networkx==3.6.1
+tqdm==4.67.3

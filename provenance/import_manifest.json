@@ -1,0 +1,1642 @@
+[
+  {
+    "file": "experiments/flash_van/attention.py",
+    "source": "archive-source/flash_van/attention.py",
+    "sha256": "8a933d812883ce99c6731c32890e4dbebc329d7ef951a46377506f09e1826ddb"
+  },
+  {
+    "file": "experiments/flash_van/plot_error.py",
+    "source": "archive-source/flash_van/plot_error.py",
+    "sha256": "5ba93acdb243b1c595de5bb871e06e9d7cf8b8d0237cbb0b93c7dec1f57ef9de"
+  },
+  {
+    "file": "experiments/flash_van/free_energy_surface.py",
+    "source": "archive-source/flash_van/free_energy_surface.py",
+    "sha256": "525a172a6524d8d949a7e3f160248fc23f3df449c8cf75bbbc6aa0170d17e22c"
+  },
+  {
+    "file": "experiments/flash_van/plot_specific_heat.py",
+    "source": "archive-source/flash_van/plot_specific_heat.py",
+    "sha256": "76278d6780d34039c49b37a9ab1becd8ac561a5660b0457a274ffa7f5d19c5c7"
+  },
+  {
+    "file": "experiments/flash_van/build_sample_pool_ddp.py",
+    "source": "archive-source/flash_van/build_sample_pool_ddp.py",
+    "sha256": "5cffe0bd29d4c92bb2362c0e50148f66c447cb1adfd52a03909ab10cb39f3c68"
+  },
+  {
+    "file": "experiments/flash_van/bootstrap_fig1.py",
+    "source": "archive-source/flash_van/bootstrap_fig1.py",
+    "sha256": "ff154dd4cdeb05b1ec1eab3ecb5f5f0f1088662e42ec729edd09a90f0f062095"
+  },
+  {
+    "file": "experiments/flash_van/environment.yml",
+    "source": "archive-source/flash_van/environment.yml",
+    "sha256": "3a5ea0fe626aa88a97217500eb8b78ac91e7c8d6f928143ba43ffef3dc136851"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig1.py",
+    "source": "archive-source/flash_van/plot_fig1.py",
+    "sha256": "cb70097edf45b2d4ea00cd7c4b4da9c68f8e18c0bd38b5712d25a6f5bcf8bdf8"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig3_2.py",
+    "source": "archive-source/flash_van/plot_fig3_2.py",
+    "sha256": "5c942963e9a6dc56a533726218e16e517d75250a30ec522e0ebd64a97c262ab8"
+  },
+  {
+    "file": "experiments/flash_van/plot_observables.py",
+    "source": "archive-source/flash_van/plot_observables.py",
+    "sha256": "bd0fa0fb13110dba5da662a4e5c22dc068d745aaa3f4e4bf6a9e3e784dc0090e"
+  },
+  {
+    "file": "experiments/flash_van/estimate_observavles.py",
+    "source": "archive-source/flash_van/estimate_observavles.py",
+    "sha256": "9e6fb04551e7f9576ab5942fdff50cfe6fba1b8ba3f8a5340dd469c971f001ee"
+  },
+  {
+    "file": "experiments/flash_van/fixed_mcmc.py",
+    "source": "archive-source/flash_van/fixed_mcmc.py",
+    "sha256": "e0026e6279e67ebbfb63b230f4d2a5d451ea0cd388f93d1f02e3e1dbcaf0c5d3"
+  },
+  {
+    "file": "experiments/flash_van/fixed_ess_mcmc.py",
+    "source": "archive-source/flash_van/fixed_ess_mcmc.py",
+    "sha256": "03d6c8f080e1b4dd6579ea8a3232309d8f08a4ded3dcc4f33dd6660baab55999"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig2b_cv_relerr.py",
+    "source": "archive-source/flash_van/plot_fig2b_cv_relerr.py",
+    "sha256": "c763012a3fe36608aa554f874c8166b6bfbb20fc391e51fee4c9f9e70f4af1f4"
+  },
+  {
+    "file": "experiments/flash_van/model_ising.py",
+    "source": "archive-source/flash_van/model_ising.py",
+    "sha256": "3a9c8dc1868997fbf1734dd6459a644cc7be734bd527dfcbf8cfa3e532ed877d"
+  },
+  {
+    "file": "experiments/flash_van/train_multitemp_free_energy_ising.py",
+    "source": "archive-source/flash_van/train_multitemp_free_energy_ising.py",
+    "sha256": "f188f4f2502524352f639fd0083be89ceb0aaa948fa3cce34ea7abc7b06206d5"
+  },
+  {
+    "file": "experiments/flash_van/train_ddp.py",
+    "source": "archive-source/flash_van/train_ddp.py",
+    "sha256": "04e90d1c9d0bb4d0b6a511bed769ff5497a78d0be47d4af4e63a3f19e00adead"
+  },
+  {
+    "file": "experiments/flash_van/train_observables.py",
+    "source": "archive-source/flash_van/train_observables.py",
+    "sha256": "a7d5dc68ac843732b3fbbc370fa5fa3020657c4e1fc6a070ac37ac919357bb54"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig1_bootstrap.py",
+    "source": "archive-source/flash_van/plot_fig1_bootstrap.py",
+    "sha256": "ad5821dc24bebc2f629b77d5318b485c4dfda4ac1f5648038f5190abc5725f03"
+  },
+  {
+    "file": "experiments/flash_van/utils.py",
+    "source": "archive-source/flash_van/utils.py",
+    "sha256": "bade6e5552d462917a085db7affbeaccdfee3bbed419442dc834cdd8b709c339"
+  },
+  {
+    "file": "experiments/flash_van/uniform_ess.py",
+    "source": "archive-source/flash_van/uniform_ess.py",
+    "sha256": "72723f5f97c7137a3d65a925faa3d9deac7b0e21f868b7bb65d0739701c9f630"
+  },
+  {
+    "file": "experiments/flash_van/interp_baseline.py",
+    "source": "archive-source/flash_van/interp_baseline.py",
+    "sha256": "b5850b32b9d151348db76cadd7265f127d10e956581e8f9099e02639fd8338d4"
+  },
+  {
+    "file": "experiments/flash_van/ablation_chainlen.py",
+    "source": "archive-source/flash_van/ablation_chainlen.py",
+    "sha256": "3598b7628f60556067d8cd202e1906e6e6dd4d0202f1cc5213ee0d58a06cd560"
+  },
+  {
+    "file": "experiments/flash_van/Pacc_ESS.py",
+    "source": "archive-source/flash_van/Pacc_ESS.py",
+    "sha256": "cbaa73679f98ff5f7cbafaee5c75b32df6da7fe19ca42b1cb7459e1cd3056c66"
+  },
+  {
+    "file": "experiments/flash_van/train_ddp_L16.py",
+    "source": "archive-source/flash_van/train_ddp_L16.py",
+    "sha256": "49ef126131260981346d6c3fcae7c44ef4e2ec00beb0900c2fc9cc13fa962e44"
+  },
+  {
+    "file": "experiments/flash_van/fixed_observables.py",
+    "source": "archive-source/flash_van/fixed_observables.py",
+    "sha256": "d4ff448516246f757e19c1093ce7e7e3aecc9c992a944bf6a6b28ae19b616094"
+  },
+  {
+    "file": "experiments/flash_van/relative_error.py",
+    "source": "archive-source/flash_van/relative_error.py",
+    "sha256": "6a6602470b9c53ce803e5cc33b798f03b5bc4eab6f7345bf62734590c99d46ea"
+  },
+  {
+    "file": "experiments/flash_van/muon.py",
+    "source": "archive-source/flash_van/muon.py",
+    "sha256": "8c1b585587694f4e3d9201fd34281157350ba8873a58daa8cbfd4242e168421c"
+  },
+  {
+    "file": "experiments/flash_van/train_ddp_observables.py",
+    "source": "archive-source/flash_van/train_ddp_observables.py",
+    "sha256": "81efd93054afc0c096c1c664584e0576fc909d3dcf2479e969d71a864a87219c"
+  },
+  {
+    "file": "experiments/flash_van/fixed_ess.py",
+    "source": "archive-source/flash_van/fixed_ess.py",
+    "sha256": "9667d15800c9d01ce8d573ff6a9b46d50a202d7d7f950ad2f7f3cef440b9ea46"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig2.py",
+    "source": "archive-source/flash_van/plot_fig2.py",
+    "sha256": "df54cd075c81e1fc7e78d1deb7e1001825304c633b7ccc5704951ac0cf15afbb"
+  },
+  {
+    "file": "experiments/flash_van/amis_anchor_sweep.py",
+    "source": "archive-source/flash_van/amis_anchor_sweep.py",
+    "sha256": "d351f2a922330af31b4cc938b3560d6491371f2a22f37cee4e34969a65bc1f09"
+  },
+  {
+    "file": "experiments/flash_van/kacward-specific-heat.py",
+    "source": "archive-source/flash_van/kacward-specific-heat.py",
+    "sha256": "ffd8cf299a31abf5574d0feb7bbed43fa2c775f9d7a303a7149c214005801a1e"
+  },
+  {
+    "file": "experiments/flash_van/specific_heat.py",
+    "source": "archive-source/flash_van/specific_heat.py",
+    "sha256": "50612ce1847853db225a129bf1ffc562b8ff1bf3e74e389fd5b57ed9efa9c8f1"
+  },
+  {
+    "file": "experiments/flash_van/plot_vaTD.py",
+    "source": "archive-source/flash_van/plot_vaTD.py",
+    "sha256": "76bfd4bd3ec3d784a4e7f2fafd27617d89bc21830b5b4663342453fbcaeaff3e"
+  },
+  {
+    "file": "experiments/flash_van/plot_appendix.py",
+    "source": "archive-source/flash_van/plot_appendix.py",
+    "sha256": "f5b4e0f6bcb3ff0aea1deb8dac48f4e803fb7b671de20bbdc76d2c7776083688"
+  },
+  {
+    "file": "experiments/flash_van/flash_ar.py",
+    "source": "archive-source/flash_van/flash_ar.py",
+    "sha256": "7d0a8ea3dfae21e548b9faffda38687e2633320f9d8d115cb7c220e78c8d29e8"
+  },
+  {
+    "file": "experiments/flash_van/plot_ablation_chainlen.py",
+    "source": "archive-source/flash_van/plot_ablation_chainlen.py",
+    "sha256": "82057a92b36508ba64c56146ccf4b188b5a6af2f3c71ed59e115310d7e4ad8cd"
+  },
+  {
+    "file": "experiments/flash_van/plot_fig3.py",
+    "source": "archive-source/flash_van/plot_fig3.py",
+    "sha256": "2b01d38409b0989577226714560b4c17340cc475ced045f9f1903ff3e0aef7a2"
+  },
+  {
+    "file": "experiments/flash_van/hamiltonian_ising.py",
+    "source": "archive-source/flash_van/hamiltonian_ising.py",
+    "sha256": "3075f75c3080bdf354978a9dec249f748e76efb34ff99406ad984d199af918cb"
+  },
+  {
+    "file": "experiments/flash_van/plot_vaTD2.py",
+    "source": "archive-source/flash_van/plot_vaTD2.py",
+    "sha256": "13c44e31d5965100f67ca546f8683fa531687ab9a547a6f44df294eaf016401e"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/attention.py",
+    "source": "archive-source/flash_van/ising3d/attention.py",
+    "sha256": "8a933d812883ce99c6731c32890e4dbebc329d7ef951a46377506f09e1826ddb"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/model_ising3d.py",
+    "source": "archive-source/flash_van/ising3d/model_ising3d.py",
+    "sha256": "68fd1e5112f6cc09989e1ecdadac4fa2f0608133ee675db7d3c23eef619475fb"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/amis_3d_field.py",
+    "source": "archive-source/flash_van/ising3d/amis_3d_field.py",
+    "sha256": "227dd3325a95e0de5af38e26d303a8011a27a3e67cd003c2072e83f027f70670"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/plot_3d.py",
+    "source": "archive-source/flash_van/ising3d/plot_3d.py",
+    "sha256": "84b560f15d321c35dac95d50a92ee10c6f01fd166ecb8b5104093eb211d98d78"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/tm_ising3d.py",
+    "source": "archive-source/flash_van/ising3d/tm_ising3d.py",
+    "sha256": "2a9a5c769cacbdcdc0726806584bb276d652ec0fa6589b0df3ebf97534b749f7"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/run_field_bootstrap.sh",
+    "source": "archive-source/flash_van/ising3d/run_field_bootstrap.sh",
+    "sha256": "c7f09f54c849d30a3d8eb3279b55d0c0d6dc702d3b7e68df2578c1025f6b5f65"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/exact_observables_3d.py",
+    "source": "archive-source/flash_van/ising3d/exact_observables_3d.py",
+    "sha256": "fc5964e35e00abe6f98e6913534642722be790d90c95e3632dd1bff8a65aa080"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/plot_3d_field.py",
+    "source": "archive-source/flash_van/ising3d/plot_3d_field.py",
+    "sha256": "7f35d93cd62fba95a78f6c7e598aea8ea40afdd3858f3cf21f0924bd94a3edb5"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/utils.py",
+    "source": "archive-source/flash_van/ising3d/utils.py",
+    "sha256": "bade6e5552d462917a085db7affbeaccdfee3bbed419442dc834cdd8b709c339"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/verify_exact_3d.py",
+    "source": "archive-source/flash_van/ising3d/verify_exact_3d.py",
+    "sha256": "af83784860858b2175dc4660bc3dfb6cc9d62b84849058ee899597416184acd0"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/amis_3d.py",
+    "source": "archive-source/flash_van/ising3d/amis_3d.py",
+    "sha256": "b00811a0cf2cc2d221379b24a0215b01662e689425760810467bb04da702bd7c"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/train_ising3d.py",
+    "source": "archive-source/flash_van/ising3d/train_ising3d.py",
+    "sha256": "64efb61808ac88963605e16e1708dd7f73df8ebc80df47435a88fede46215d43"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/hamiltonian_ising3d.py",
+    "source": "archive-source/flash_van/ising3d/hamiltonian_ising3d.py",
+    "sha256": "439521a840f907e1ef5af5349840e45aa5be92360690494042ace17e61501698"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/cache_3d_field_pool.py",
+    "source": "archive-source/flash_van/ising3d/cache_3d_field_pool.py",
+    "sha256": "2f517ca131bd5c61280694bcb444705d703bccc9e72ba6e0031be25531ffed89"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/muon.py",
+    "source": "archive-source/flash_van/ising3d/muon.py",
+    "sha256": "8c1b585587694f4e3d9201fd34281157350ba8873a58daa8cbfd4242e168421c"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/anchors_3d.py",
+    "source": "archive-source/flash_van/ising3d/anchors_3d.py",
+    "sha256": "41b08bc30f2d5cc914500a64fe92b128cfb6e1dad1db185aa1f21c47bbd75536"
+  },
+  {
+    "file": "experiments/flash_van/ising3d/flash_ar.py",
+    "source": "archive-source/flash_van/ising3d/flash_ar.py",
+    "sha256": "7d0a8ea3dfae21e548b9faffda38687e2633320f9d8d115cb7c220e78c8d29e8"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/extend_kcm_anchor_embeddings_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/extend_kcm_anchor_embeddings_20261011.py",
+    "sha256": "9bd27563b501239803d0803adf36387773bc7e1eac19ac7d3c70585ebdb57635"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_demo.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_demo.py",
+    "sha256": "8f27c1ea91556f4d2e6b6a0f888fe3e4fdbb7d927060ec8ff235f1aea54e5d02"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_kcm_validation_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_kcm_validation_20261011.py",
+    "sha256": "f1c96fd8b9735161dbdb41e5b8f283cd8be5e6268302f860e14420cd5ea38390"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/prefix_kcm_prototype.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/prefix_kcm_prototype.py",
+    "sha256": "ed627050983917978c5b29f95e86b27de8e06b4187f58c41ae7dcde58422614b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/build_trajectory_pool.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/build_trajectory_pool.py",
+    "sha256": "783eff637aed3f926c3e53c380e8cd1bb68b3b4bcd4c83a2d052a28c523f7e0e"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/train_prefix_kcm.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/train_prefix_kcm.py",
+    "sha256": "a779a45738031976607fbc3d94aec4ab1e6dd72ee1de691035b3fb960c828066"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/watch_and_plot.sh",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/watch_and_plot.sh",
+    "sha256": "f302305b4ca1aca383598cf81f947b7cf64eaee6f9a93ad25519d23d3704505d"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_exact_grid81.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_exact_grid81.py",
+    "sha256": "280ebd50a515f32a4f8d9f05937e0c2851eb6d112b35a33632beadf4687b7b64"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/plot_neural.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/plot_neural.py",
+    "sha256": "41458ff849eb9076ec20be03a86131b8a77fe0a9f71d4742627838bf89efbf46"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_ess_dense_bootstrap_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_ess_dense_bootstrap_20261011.py",
+    "sha256": "eafc3a70ed890b9f3e5163788c89e7f9177e895df2845a9764c543f491fc104b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/neural_proposal.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/neural_proposal.py",
+    "sha256": "aba59c0d1f525cf85cd7c9b2a81928ccc4c7de40886074b70a16bf896269260b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_kcm_forward_validation_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_kcm_forward_validation_20261011.py",
+    "sha256": "b9efbc91ad617481649408eb698165dff06a9177c87bd95ff89dd0c7356b1ebd"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_large.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_large.py",
+    "sha256": "82b5c3aa482a94d4aab00544a230f09dea75277f24e672fa12a1ec62e3fe4743"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_model.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_model.py",
+    "sha256": "2964edcd0e591bc1ffbb1d580cfb244bdc00db9c16d0d8c1b267c12356af4fe1"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/plot_L16.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/plot_L16.py",
+    "sha256": "f88677dd18e36dd6c88f9cb6e3f741738f6ed661d3e72ef5c6922ffaa0f7c3a7"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/train_neural.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/train_neural.py",
+    "sha256": "60ad59a3e979af980f8eb4b6a5d1631cfb0459d36122b31dbade15e4550b299e"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/plot_fixed.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/plot_fixed.py",
+    "sha256": "d01671c417e12c4a01cf5ac38077f70f1d6ae8feb94e20e4750c0d7d21d2b65f"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_joint_statistics_20261011.cpp",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_joint_statistics_20261011.cpp",
+    "sha256": "9e0384f73ab6ff02ecfde075118bd3add604f14c9f7662e7af5dbae386b91e6f"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/audit_kcm_weight_tails_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/audit_kcm_weight_tails_20261011.py",
+    "sha256": "f4aad57a3d2747a746c5b4ca80f82fa4b9fafe3d4c6dac3215aea6084f1e5a58"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_demo2.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_demo2.py",
+    "sha256": "719c7343a0362234bb7fc58cbafad427d9503e8c757e39e16473f229453d5928"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_L16.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_L16.py",
+    "sha256": "79c49e2b9d82960c50c62531d16d69cd609f2472d0ba34f23022c7d4cc864c1b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/evaluate_kcm_interpolated_field_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/evaluate_kcm_interpolated_field_20261011.py",
+    "sha256": "09c3775666dfe29fa8c699ef9fd05d46b043c5c6b86da033c49433d94ae8ba46"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/plot_scgf.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/plot_scgf.py",
+    "sha256": "16092c497f4f3373d936c191c1ef5240fde89328c2a1008f8b5b487c7117db7e"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/audit_kcm_doob_equal_budget_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/audit_kcm_doob_equal_budget_20261011.py",
+    "sha256": "27509336bd23b0d0a11e0c9537d66bd1b77f8e49bf16285127b406ea18327294"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/run_neural_bg.sh",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/run_neural_bg.sh",
+    "sha256": "dd03857de5ebc7abba0149c82a18d7d77ab7a5cbe0c134f2f522c51d724f8c14"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/ablate_anchors.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/ablate_anchors.py",
+    "sha256": "22d25c50475dfc3f0556fabdf9dd1b93efdff74dc6c0aa4fc49de99c2c622107"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/plot_rebuttal.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/plot_rebuttal.py",
+    "sha256": "d632af87d69e1b7ca1b4525fef0041c6f517f4cdc04dc33cc4fa065d6fea2835"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/select_anchors.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/select_anchors.py",
+    "sha256": "746e32bcac535edfb3fb2f7e1b9d0af4c14a6b3906e7be0b1600b3a635d974e8"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/doob_pool.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/doob_pool.py",
+    "sha256": "433abbe4e83621d200a85eee85a59a31cf022c0560b7242562e2852aa7bb4e86"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/reweight_scgf.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/reweight_scgf.py",
+    "sha256": "0783e9ec1273362d9449253497f79402b9bb9565fc10e74122f0d57f658aa808"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/estimators.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/estimators.py",
+    "sha256": "b59129cc429d72916d1b1a1467f1a26d13d376a302754d7ac7c15167f9ec3ef8"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/refine_kcm_forward_kl_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/refine_kcm_forward_kl_20261011.py",
+    "sha256": "e3c5fb3a50f86379317e61d562e701ece3490d9b69d2687299bac06d6829cc0d"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/kcm_joint_bootstrap.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/kcm_joint_bootstrap.py",
+    "sha256": "ba9bfd21e165321d6e9800ec343bcca81710af3ce798b594d9f25d6f759e53a2"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/evaluate_kcm_neural_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/evaluate_kcm_neural_20261011.py",
+    "sha256": "e122f4978509f74be654e6dc6386de1d91688d9408e587524ef0044932fb370c"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/select_anchors2.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/select_anchors2.py",
+    "sha256": "f03abc34ae78022ac5c56da5425a0c51a299171af095a73f6cf0ccdbc3b2161b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/refine_kcm_neural_20261011.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/refine_kcm_neural_20261011.py",
+    "sha256": "a007d7901cee4c2322762aa3ff2c3a4fbb368a884618931d655e0a3c9ca6c1b2"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/prefix_kcm_prototype_20261012.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/prefix_kcm_prototype_20261012.py",
+    "sha256": "ed627050983917978c5b29f95e86b27de8e06b4187f58c41ae7dcde58422614b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/evaluate_architecture.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/evaluate_architecture.py",
+    "sha256": "c44a353e139a88e29b371ae4e20e6ed4628448a87fd7dec9b41505d12b3485bf"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/verify_training.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/verify_training.py",
+    "sha256": "cf4829dee9c9b6cab76c51d61e45402dd192f5386c399af2b34bcfe145a21f45"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/train_matched.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/train_matched.py",
+    "sha256": "a1d6d8874649055b3e8dceb21aa879f4db864860d766320241c46909d976e408"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/neural_proposal.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/neural_proposal.py",
+    "sha256": "aba59c0d1f525cf85cd7c9b2a81928ccc4c7de40886074b70a16bf896269260b"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/bounded_training.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/bounded_training.py",
+    "sha256": "fd384290516afd88ca041b511311bed160b6fa2f8976dec9ee18106a13045690"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/field_models.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/field_models.py",
+    "sha256": "4ca5a0d8bc1c35b5611bb7ff530d88a80b1195bdaca8d6089de2d882eca73dd8"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/continue_to_9000.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/continue_to_9000.py",
+    "sha256": "d75bd9fbd59953b0b21c02a8eed2ca0699159201e724647a7a1822a8a6006716"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/final_mlp6000.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/final_mlp6000.py",
+    "sha256": "227b57d9b431b68a6ef374dbf859d9ef96a7253b943b127e45a0425340dbface"
+  },
+  {
+    "file": "experiments/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/continue_variational.py",
+    "source": "archive-source/flash_van/KCM_SCGF_demo/architecture_comparison_20261012/src/continue_variational.py",
+    "sha256": "3d499f12387cc5adfb91155589c71e8902127e8b0e0d3233fdf6fe65393cc0c0"
+  },
+  {
+    "file": "experiments/flash_van_field2/attention.py",
+    "source": "archive-source/flash_van_field2/attention.py",
+    "sha256": "8a933d812883ce99c6731c32890e4dbebc329d7ef951a46377506f09e1826ddb"
+  },
+  {
+    "file": "experiments/flash_van_field2/make_exact.py",
+    "source": "archive-source/flash_van_field2/make_exact.py",
+    "sha256": "52302a13acfc87ea21b8ee4abb74ec6a55a78c3099509ba2bf3177a07587100f"
+  },
+  {
+    "file": "experiments/flash_van_field2/field_ess_full_bootstrap.py",
+    "source": "archive-source/flash_van_field2/field_ess_full_bootstrap.py",
+    "sha256": "a0023a4d3ad659f4efa84892b37c6cbd0581b8d7f0c8b5f350886717b393a00b"
+  },
+  {
+    "file": "experiments/flash_van_field2/validate_field_ess_original.py",
+    "source": "archive-source/flash_van_field2/validate_field_ess_original.py",
+    "sha256": "951b588dad434682df64ecbf208eb0692a914d948aa223465b4e151ae11d0860"
+  },
+  {
+    "file": "experiments/flash_van_field2/make_anchors.py",
+    "source": "archive-source/flash_van_field2/make_anchors.py",
+    "sha256": "9dab8059c6a5b4e988b17d02dc1ec5bdd128224e7d9ee36fc9993fea4c279d9d"
+  },
+  {
+    "file": "experiments/flash_van_field2/build_pool_field.py",
+    "source": "archive-source/flash_van_field2/build_pool_field.py",
+    "sha256": "026175ea60db857321177d17f630f65cabd639bd90ac1896fe81807321958031"
+  },
+  {
+    "file": "experiments/flash_van_field2/fisher_anchors.py",
+    "source": "archive-source/flash_van_field2/fisher_anchors.py",
+    "sha256": "9d82777681edd04cb7a98158b3c0042e8e01fafbf624bba31e5c0a8ee4184cc9"
+  },
+  {
+    "file": "experiments/flash_van_field2/make_figs.py",
+    "source": "archive-source/flash_van_field2/make_figs.py",
+    "sha256": "abef8c5d952d5e1bc136eaa0af51e27dbf0733d7445088ab217262b3733c6f50"
+  },
+  {
+    "file": "experiments/flash_van_field2/extend_field_response.py",
+    "source": "archive-source/flash_van_field2/extend_field_response.py",
+    "sha256": "881fcc65476a7e033fc7c9ac0b06ea273cc275689c4897f670a63d39f9f7c0c4"
+  },
+  {
+    "file": "experiments/flash_van_field2/tm_field.py",
+    "source": "archive-source/flash_van_field2/tm_field.py",
+    "sha256": "eef69fe92c87f6558ca8b1ac631386da02d86d9c58459dea40dbc418212eb7c2"
+  },
+  {
+    "file": "experiments/flash_van_field2/model_ising.py",
+    "source": "archive-source/flash_van_field2/model_ising.py",
+    "sha256": "3a9c8dc1868997fbf1734dd6459a644cc7be734bd527dfcbf8cfa3e532ed877d"
+  },
+  {
+    "file": "experiments/flash_van_field2/amis_plane_ess.py",
+    "source": "archive-source/flash_van_field2/amis_plane_ess.py",
+    "sha256": "8acd89e7fa826eee8201b9ca9a59f7b05a079a4d1ff27e71f9730bb184118407"
+  },
+  {
+    "file": "experiments/flash_van_field2/audit_field_ess.py",
+    "source": "archive-source/flash_van_field2/audit_field_ess.py",
+    "sha256": "9490e7a00052e3765aa207c6bbef3596c92f4d54d82c731db44903238518d788"
+  },
+  {
+    "file": "experiments/flash_van_field2/utils.py",
+    "source": "archive-source/flash_van_field2/utils.py",
+    "sha256": "bade6e5552d462917a085db7affbeaccdfee3bbed419442dc834cdd8b709c339"
+  },
+  {
+    "file": "experiments/flash_van_field2/REPRODUCE.sh",
+    "source": "archive-source/flash_van_field2/REPRODUCE.sh",
+    "sha256": "79eb5935fc7a3f4c139bd422cf67c31a7c6814fb0e3718b5f232106507e50cf7"
+  },
+  {
+    "file": "experiments/flash_van_field2/train_field.py",
+    "source": "archive-source/flash_van_field2/train_field.py",
+    "sha256": "85a20862646ca714cda3e665290f35202340d7588ce3b9d34e82262b6b54f933"
+  },
+  {
+    "file": "experiments/flash_van_field2/muon.py",
+    "source": "archive-source/flash_van_field2/muon.py",
+    "sha256": "8c1b585587694f4e3d9201fd34281157350ba8873a58daa8cbfd4242e168421c"
+  },
+  {
+    "file": "experiments/flash_van_field2/amis_plane.py",
+    "source": "archive-source/flash_van_field2/amis_plane.py",
+    "sha256": "be2865d89a93680372bc5917d0bb74aa524f56bef16eea30538da750cec76c91"
+  },
+  {
+    "file": "experiments/flash_van_field2/flash_ar.py",
+    "source": "archive-source/flash_van_field2/flash_ar.py",
+    "sha256": "7d0a8ea3dfae21e548b9faffda38687e2633320f9d8d115cb7c220e78c8d29e8"
+  },
+  {
+    "file": "experiments/flash_van_field2/hamiltonian_field.py",
+    "source": "archive-source/flash_van_field2/hamiltonian_field.py",
+    "sha256": "f23f692d6a00f75bc45779270a6885fb7b16e22241038e40fe5dd4c482d88f66"
+  },
+  {
+    "file": "experiments/flash_van_field2/field_ess_kernels.cpp",
+    "source": "archive-source/flash_van_field2/field_ess_kernels.cpp",
+    "sha256": "7f4c6eadebf5aec69df1aa0128cb4f03dcad1a5f80a0991079587a2926e87db5"
+  },
+  {
+    "file": "experiments/flash_van_xy/test_xy.py",
+    "source": "archive-source/flash_van_xy/test_xy.py",
+    "sha256": "2ffcbea6d74a5c34bd97c542b3db46fedb6fddab0dd58d74ce278e934b644a7b"
+  },
+  {
+    "file": "experiments/flash_van_xy/model_xy.py",
+    "source": "archive-source/flash_van_xy/model_xy.py",
+    "sha256": "b6664cca672b7d3d8f859b4d2c702886119702a0708f53bc138ab2b8282fe4b9"
+  },
+  {
+    "file": "experiments/flash_van_xy/attention.py",
+    "source": "archive-source/flash_van_xy/attention.py",
+    "sha256": "8a933d812883ce99c6731c32890e4dbebc329d7ef951a46377506f09e1826ddb"
+  },
+  {
+    "file": "experiments/flash_van_xy/xy_bootstrap_relative_error_20261011.py",
+    "source": "archive-source/flash_van_xy/xy_bootstrap_relative_error_20261011.py",
+    "sha256": "5f20f2ebe618e71c7f55da3be283c8f8de4d8392d21c26ae631ed55ad1a2778b"
+  },
+  {
+    "file": "experiments/flash_van_xy/diagnose_error.py",
+    "source": "archive-source/flash_van_xy/diagnose_error.py",
+    "sha256": "58cdfe49b3ad9da30626b532d319ae412f8d7ebd35b3663bef559e6b4872c210"
+  },
+  {
+    "file": "experiments/flash_van_xy/train_xy.py",
+    "source": "archive-source/flash_van_xy/train_xy.py",
+    "sha256": "bc86cb00d8f93dc2bd9f62e24cf93ba8150af3a996296658329ef843f0b9b46c"
+  },
+  {
+    "file": "experiments/flash_van_xy/amis_xy.py",
+    "source": "archive-source/flash_van_xy/amis_xy.py",
+    "sha256": "2c9b243f262b387f704cda8d821ceebebafd0301bebe7c4a8f5f55e4bdd52d82"
+  },
+  {
+    "file": "experiments/flash_van_xy/bench_hb.py",
+    "source": "archive-source/flash_van_xy/bench_hb.py",
+    "sha256": "290021c1aa9ad71f00717148b726a70ccb7c8ed56534ee07b00f1ab2fdd369d4"
+  },
+  {
+    "file": "experiments/flash_van_xy/von_mises.py",
+    "source": "archive-source/flash_van_xy/von_mises.py",
+    "sha256": "422ea635606347a5b7f75ae91d9e0371b44e6868d28f899115ccf9d8ffda53b6"
+  },
+  {
+    "file": "experiments/flash_van_xy/plot_xy_final.py",
+    "source": "archive-source/flash_van_xy/plot_xy_final.py",
+    "sha256": "8c69b17ff01fc34585f2718eaa762cb1c9d468f81277b35b8a3afa22dd6bac4a"
+  },
+  {
+    "file": "experiments/flash_van_xy/merge_ti.py",
+    "source": "archive-source/flash_van_xy/merge_ti.py",
+    "sha256": "b1860172bfc0d33750a70bf7e065ec7c46c8bbf4c31a8fa69f6241a97028e931"
+  },
+  {
+    "file": "experiments/flash_van_xy/diagnose_model.py",
+    "source": "archive-source/flash_van_xy/diagnose_model.py",
+    "sha256": "64b386cf0a4bc1a166ea4f3177f2a7605560feb599e23c8ced930aa70e671bc8"
+  },
+  {
+    "file": "experiments/flash_van_xy/xy_mcmc.py",
+    "source": "archive-source/flash_van_xy/xy_mcmc.py",
+    "sha256": "87f57d9ce04c2e4824af6119f210bc42750f0eb58f9323044c52b23107cadf17"
+  },
+  {
+    "file": "experiments/flash_van_xy/utils.py",
+    "source": "archive-source/flash_van_xy/utils.py",
+    "sha256": "bade6e5552d462917a085db7affbeaccdfee3bbed419442dc834cdd8b709c339"
+  },
+  {
+    "file": "experiments/flash_van_xy/muon.py",
+    "source": "archive-source/flash_van_xy/muon.py",
+    "sha256": "8c1b585587694f4e3d9201fd34281157350ba8873a58daa8cbfd4242e168421c"
+  },
+  {
+    "file": "experiments/flash_van_xy/eval_checkpoints.py",
+    "source": "archive-source/flash_van_xy/eval_checkpoints.py",
+    "sha256": "ac6855dbdff6a943dd847948c7d021a97db1ad485db09f213f160f04c572ddab"
+  },
+  {
+    "file": "experiments/flash_van_xy/hamiltonian_xy.py",
+    "source": "archive-source/flash_van_xy/hamiltonian_xy.py",
+    "sha256": "0f097b472f4d6826539494f6e3d8a0e694f2d2153aa7d4a33b2f50ec1606806a"
+  },
+  {
+    "file": "experiments/flash_van_xy/plot_xy_rebuttal.py",
+    "source": "archive-source/flash_van_xy/plot_xy_rebuttal.py",
+    "sha256": "97156281b065415b2b4d7908b73cfb631bb12c6a118a870817d30ad986f1b99d"
+  },
+  {
+    "file": "experiments/flash_van_xy/test_amis_synthetic.py",
+    "source": "archive-source/flash_van_xy/test_amis_synthetic.py",
+    "sha256": "7e6f2a5aad024b21d2e206713779bab11b228b2a0796642d166ef2ad97214145"
+  },
+  {
+    "file": "experiments/flash_van_xy/build_pool_xy.py",
+    "source": "archive-source/flash_van_xy/build_pool_xy.py",
+    "sha256": "c3ac8838e639e8a0c76424bf8284b1abccbe7fe45c95ce927a0415e78c037a4d"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/run_warm_six_figures.py",
+    "source": "archive-source/flash_van_mpvan/run_warm_six_figures.py",
+    "sha256": "c326909f64d623f29913ac2a470c7ea1f9d3ed33bccb3e5f4623980ac9318b61"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/run.py",
+    "source": "archive-source/flash_van_mpvan/run.py",
+    "sha256": "26de91be0805aa6ec1a694d1f82a94fdebf4e96f672e7aa471fe9bfc1ef38448"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/checkpoint_sensitivity.py",
+    "source": "archive-source/flash_van_mpvan/checkpoint_sensitivity.py",
+    "sha256": "7e3abd3c248520e549d52da9f0ac498eb3f7da970d9ad4d1e7cf293a2b55190f"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/run_capacity.py",
+    "source": "archive-source/flash_van_mpvan/run_capacity.py",
+    "sha256": "165339aea01976f8f96fa9c90de48cda4fc2439dc3c838681f1a03e5739baaac"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/audit_outputs.py",
+    "source": "archive-source/flash_van_mpvan/audit_outputs.py",
+    "sha256": "e701c3caaaf606b190a4f140eba56ae29468b4de7d527feb3d2a6d547fabeb74"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/pyproject.toml",
+    "source": "archive-source/flash_van_mpvan/pyproject.toml",
+    "sha256": "548cb73ea748e2e999e3106559d3deadef4b486f36f48592d96436d9daeacc5e"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/summarize_capacity.py",
+    "source": "archive-source/flash_van_mpvan/summarize_capacity.py",
+    "sha256": "93fc15a73bd3b6680e7074fe262d92509266271b7244a9e81ddb7bcedd6748c2"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/summarize.py",
+    "source": "archive-source/flash_van_mpvan/summarize.py",
+    "sha256": "f6aa973ef2305e59cc132a20700f9799b5facca695bef35e3a432499906cc644"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/audit_capacity.py",
+    "source": "archive-source/flash_van_mpvan/audit_capacity.py",
+    "sha256": "f75a48c3acab08259fd3ed62c224ea3322c985e61439344d832b445c128e62b6"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/plot_mpvan_style_six_seeds.py",
+    "source": "archive-source/flash_van_mpvan/plot_mpvan_style_six_seeds.py",
+    "sha256": "2ea36faeb4c11c79ab747d78397e09c41d8f8cd0b2326b09d990f77d421c2953"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/audit_budget.py",
+    "source": "archive-source/flash_van_mpvan/audit_budget.py",
+    "sha256": "d509cb6829b02487b8e1e9649e5eac25c3184272359a788d5e8479c094ddb0f8"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/summarize_budget.py",
+    "source": "archive-source/flash_van_mpvan/summarize_budget.py",
+    "sha256": "df62eac20b77af7c29cfbcf1d4d7d131501d55ff8d71312284cf50bef64103b5"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/run_budget.py",
+    "source": "archive-source/flash_van_mpvan/run_budget.py",
+    "sha256": "d78ebe5199ec3be47c989c1fd79530da7f2d0fecb220e9f7c048e3225eed81ad"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_bootstrap_20261013.py",
+    "source": "archive-source/flash_van_mpvan/wpe_bootstrap_20261013.py",
+    "sha256": "978f90214ca95910b0ee24596e84a7638c386c016d9cccbe88948ac98c6d8b1a"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/run_experiment.py",
+    "source": "archive-source/flash_van_mpvan/run_experiment.py",
+    "sha256": "0f6cb804989baab9a1f3edfa55c4b57ff4114c353001d31cd1d56ac9c865ecaf"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/prepare_single360k_20261013.py",
+    "source": "archive-source/flash_van_mpvan/prepare_single360k_20261013.py",
+    "sha256": "7fa19fa07e4793881fc69d78069356de3f61cbbd7f866b7e915f3e4fbc53cb20"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/figure_plot_smoke.py",
+    "source": "archive-source/flash_van_mpvan/figure_plot_smoke.py",
+    "sha256": "006fe9b93afdd5c130935319a705a72a8b8c36ee9884819f3f26545c33070bcf"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/exact_checkpoint.py",
+    "source": "archive-source/flash_van_mpvan/exact_checkpoint.py",
+    "sha256": "bcd0b4ebeefa3a3d6bcfbe3efa44fa4e38d7356b6c3dcc1d1c841e4139574d40"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_statistics_20261013.cpp",
+    "source": "archive-source/flash_van_mpvan/wpe_statistics_20261013.cpp",
+    "sha256": "c20901c3f11715cdd06bd6ed0f58810b682905be027f0ad7d0c64359a4ffb938"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_exact_mixture.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_exact_mixture.py",
+    "sha256": "cbd492a13bb31c5a197b8a2a4deece84cc06c66d5a37dd269c4f0910f320c8d2"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_model.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_model.py",
+    "sha256": "28fa88a3d03aa3aed6e4cbfd5ef41e1f5a8ec965cc032ca9cb8ce37e8466d9a7"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_exact_model.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_exact_model.py",
+    "sha256": "479a564a5dc8e8999d74b3c5a87fd196778caa12426e58a9dff806d8d1ebca0d"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_budget_runner.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_budget_runner.py",
+    "sha256": "4230c45160a8fa50a0547611b65673c4b9f14036c118e97a25230304f475cc3b"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_training.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_training.py",
+    "sha256": "daa47ab37900bc284800749116842463bafcb833da895d59713f960d6d386201"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/gpu_validation.py",
+    "source": "archive-source/flash_van_mpvan/tests/gpu_validation.py",
+    "sha256": "443e0c9b9eb765e058da7d99616e7279ba10a9a4b917ca67faa2e6bac9e19e9e"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_physics.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_physics.py",
+    "sha256": "9c42d9da09cca13c04c5d650dd21815b6dc39636e818a92debd82ef542641aa9"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_estimation.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_estimation.py",
+    "sha256": "241ae17f65fdcefafa26bf52f1cd475f4a57699cf1325bd67a9faed6918f2684"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_budget.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_budget.py",
+    "sha256": "17505fda1c032b0e26171c700646c2b9d35c2bf514bff9adfc65ff269b33052d"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/tests/test_pipeline.py",
+    "source": "archive-source/flash_van_mpvan/tests/test_pipeline.py",
+    "sha256": "d56f58b3ae0d911fdb08831fe10934cc8574198351dcfd96390dba0af60dc38a"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/exact_mixture.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/exact_mixture.py",
+    "sha256": "1fdff5590e774d0da52cf18ab26d379a18ca6140375bbd5758caaf25a099eaff"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/budget.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/budget.py",
+    "sha256": "067131efce0da4e54a86a61b27a59935ba7170b6dceac7ee039505bbdf0aaae6"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/exact_model.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/exact_model.py",
+    "sha256": "1e10fdda8587d55cd7f297708e0d513aba308147a96e305ea1791ca5031e0b44"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/estimation.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/estimation.py",
+    "sha256": "42a439d5997ee2a58142f4af65f7aaf532dfedda2766fe5791f78660508f19bb"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/__init__.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/__init__.py",
+    "sha256": "209039a7bab26400fef88034320935df5df5afe6e43a5ec16159f14eec98d3da"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/model.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/model.py",
+    "sha256": "4288e2f0f0ee8d66b2f301e0bb3387146cd2aaf2aedef3be8b1ec835c68efb3c"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/physics.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/physics.py",
+    "sha256": "22e4f62816d09d763a068c815beca60dbc0580843b6c47b9fde30f59a4732c9c"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/wpe_van/training.py",
+    "source": "archive-source/flash_van_mpvan/wpe_van/training.py",
+    "sha256": "432200be49625207e156cd325b9f04ed21259a1ace4a74312a0dae9c4210af0e"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/figures/mpvan_style_six_seeds_v1/plot_mpvan_style_six_seeds.py",
+    "source": "archive-source/flash_van_mpvan/figures/mpvan_style_six_seeds_v1/plot_mpvan_style_six_seeds.py",
+    "sha256": "2ea36faeb4c11c79ab747d78397e09c41d8f8cd0b2326b09d990f77d421c2953"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/runs/figure_fixed_budget_20261012/fixed_budget.py",
+    "source": "archive-source/flash_van_mpvan/runs/figure_fixed_budget_20261012/fixed_budget.py",
+    "sha256": "a7473211e44a7113673fcee53e0de1ce08d37114523e1e0a52631087e1f3a118"
+  },
+  {
+    "file": "experiments/flash_van_mpvan/runs/figure_fixed_budget_20261012/fixed_budget.cpp",
+    "source": "archive-source/flash_van_mpvan/runs/figure_fixed_budget_20261012/fixed_budget.cpp",
+    "sha256": "d1947a38650de95d495f8ead22d73d99f81ea0dcea0f35c0f699fc28a825fdb2"
+  },
+  {
+    "file": "experiments/multitemp/obc/main_benchmark.py",
+    "source": "archive-source/multitemp/obc/main_benchmark.py",
+    "sha256": "df34aa9c166d22c4a2a6e457c17a5d3fd8e10769ed7e8fb50d74d8f69a4712fb"
+  },
+  {
+    "file": "experiments/multitemp/obc/kacward_sparse.py",
+    "source": "archive-source/multitemp/obc/kacward_sparse.py",
+    "sha256": "cf3e6156f5aecb7713aea56a3fea959e0561fe3a4b784564f5b65a79f8d844c8"
+  },
+  {
+    "file": "experiments/multitemp/obc/free_energy_surface.py",
+    "source": "archive-source/multitemp/obc/free_energy_surface.py",
+    "sha256": "8cbadfce36bf88dbf2a51fd7888621485794bd000499679120bb2849f5553e33"
+  },
+  {
+    "file": "experiments/multitemp/obc/build_sample_pool.py",
+    "source": "archive-source/multitemp/obc/build_sample_pool.py",
+    "sha256": "a0ea43531aacab3a147cc722b9386760db2d8299d58db76f818c2fe79759591b"
+  },
+  {
+    "file": "experiments/multitemp/obc/unique_samples_mcmc.py",
+    "source": "archive-source/multitemp/obc/unique_samples_mcmc.py",
+    "sha256": "ab543ec88589735f524da5891c08bd990e040e03527c7068b653991bb8e85bb8"
+  },
+  {
+    "file": "experiments/multitemp/obc/model_kv_cache.py",
+    "source": "archive-source/multitemp/obc/model_kv_cache.py",
+    "sha256": "671cb44ae75af27051590f670c43cf53502bcced59f21acf487ad229adf1fb23"
+  },
+  {
+    "file": "experiments/multitemp/obc/main_kv_cache_for_h200.py",
+    "source": "archive-source/multitemp/obc/main_kv_cache_for_h200.py",
+    "sha256": "9c8443c344b42cfe7ae21f612685f4aa035b42ff4a0d6e3b71655db33f7687da"
+  },
+  {
+    "file": "experiments/multitemp/obc/main_kv_cache.py",
+    "source": "archive-source/multitemp/obc/main_kv_cache.py",
+    "sha256": "58a2107df4e46717891bcfa62109c9e845d9776456b5d4ad6ad73109e5104a7b"
+  },
+  {
+    "file": "experiments/multitemp/obc/model_beta_embedding.py",
+    "source": "archive-source/multitemp/obc/model_beta_embedding.py",
+    "sha256": "c74f100658610fefc9c046a0d612c6c924246e897766abda1a847806fb46b21b"
+  },
+  {
+    "file": "experiments/multitemp/obc/utils.py",
+    "source": "archive-source/multitemp/obc/utils.py",
+    "sha256": "fcc2faa6a8c716a248275c52bab420954525da6452530b19670587b83aad5253"
+  },
+  {
+    "file": "experiments/multitemp/obc/main_all_beta_emb.py",
+    "source": "archive-source/multitemp/obc/main_all_beta_emb.py",
+    "sha256": "0f252fd9262a57cd6468f324f6d865ff18e17836e48e76b15a495fc4c03bcda8"
+  },
+  {
+    "file": "experiments/multitemp/obc/model_benchmark.py",
+    "source": "archive-source/multitemp/obc/model_benchmark.py",
+    "sha256": "e2a947afe4a6d4e0df2568a58484a4de74f10276b0e9b2effa949f6697d65897"
+  },
+  {
+    "file": "experiments/multitemp/obc/args.py",
+    "source": "archive-source/multitemp/obc/args.py",
+    "sha256": "8e5ee394729781bc6c22275ff41865cec819dd56f4aac89267d8de45ba5188dd"
+  },
+  {
+    "file": "experiments/multitemp/obc/ais.py",
+    "source": "archive-source/multitemp/obc/ais.py",
+    "sha256": "0ca1fb7d9df025975c6358d3f46eb3ceb09affc660d2b78f2036c11ebded8460"
+  },
+  {
+    "file": "experiments/multitemp/obc/main_kv_cache_temps31.py",
+    "source": "archive-source/multitemp/obc/main_kv_cache_temps31.py",
+    "sha256": "c1381a3264ab1c10417c06d51bc646c8b5ed053e09a8b507fbc1d073519bc211"
+  },
+  {
+    "file": "experiments/multitemp/obc/ais_mixture.py",
+    "source": "archive-source/multitemp/obc/ais_mixture.py",
+    "sha256": "7612b2d3f0504962009aa19cedf24b3b668647cf0f9ed004dc4d4b1ba886950d"
+  },
+  {
+    "file": "experiments/multitemp/obc/model_kv_cache_temps31.py",
+    "source": "archive-source/multitemp/obc/model_kv_cache_temps31.py",
+    "sha256": "ac8467c677943a565214f0b38d263bd2444a1dcc034700c4c99c6436a464c4ff"
+  },
+  {
+    "file": "experiments/multitemp/obc/ess.py",
+    "source": "archive-source/multitemp/obc/ess.py",
+    "sha256": "28e215c95fbb0b83e2afeea197da87b6d83acb331055dfd4a30f7cd71e4c34dc"
+  },
+  {
+    "file": "experiments/multitemp/obc/estimate_observables.py",
+    "source": "archive-source/multitemp/obc/estimate_observables.py",
+    "sha256": "4d4644c664e32b891e9c95734c98b8154aed18e3a351f55adacbb586de8642f9"
+  },
+  {
+    "file": "experiments/multitemp/obc/ais_mis_10temps_100temps.py",
+    "source": "archive-source/multitemp/obc/ais_mis_10temps_100temps.py",
+    "sha256": "585c140270cc83979e11f8680544186a76f7d9b38226d99ee145ecea5d2e6e53"
+  },
+  {
+    "file": "experiments/multitemp/pbc/free_energy_surface.py",
+    "source": "archive-source/multitemp/pbc/free_energy_surface.py",
+    "sha256": "0e24c323c962755d15fbc1eb54cc4945e90c3f05382d9590566bc7dc710da412"
+  },
+  {
+    "file": "experiments/multitemp/pbc/resample.py",
+    "source": "archive-source/multitemp/pbc/resample.py",
+    "sha256": "aa5162998271dfef6f42134321fff22f11473c4a8da77959808f914b4f2ffbfc"
+  },
+  {
+    "file": "experiments/multitemp/pbc/unique_samples_mcmc.py",
+    "source": "archive-source/multitemp/pbc/unique_samples_mcmc.py",
+    "sha256": "fe363e4f2db0ad6748ea05958078a3ad4919811849877a4583dacd11cc082ef8"
+  },
+  {
+    "file": "experiments/multitemp/pbc/plot_combined_error.py",
+    "source": "archive-source/multitemp/pbc/plot_combined_error.py",
+    "sha256": "42b25495b27d352c04899b939b9b74afea9bae1524339d04c9bc4bf89ae98c9c"
+  },
+  {
+    "file": "experiments/multitemp/pbc/build_sample_pool_pbc.py",
+    "source": "archive-source/multitemp/pbc/build_sample_pool_pbc.py",
+    "sha256": "2ff45f14d010e3deff9bf95af3f122b8b92014ea44c602771ca66c3e29ad1954"
+  },
+  {
+    "file": "experiments/multitemp/pbc/free_energy_resample_error.py",
+    "source": "archive-source/multitemp/pbc/free_energy_resample_error.py",
+    "sha256": "7506e6a0950371dfc64976a5ca52f229246878b08baef0b8f0d6fa933f6e05a5"
+  },
+  {
+    "file": "experiments/multitemp/pbc/main_pbc_benchmark.py",
+    "source": "archive-source/multitemp/pbc/main_pbc_benchmark.py",
+    "sha256": "009c27d401f193d25ef4cb896eaa6484ec860255bb949d1d2e9302511de828e7"
+  },
+  {
+    "file": "experiments/multitemp/pbc/ais_mix_10temps.py",
+    "source": "archive-source/multitemp/pbc/ais_mix_10temps.py",
+    "sha256": "d198ac5f05b23d2ce051f73ba12614dc9ba4e39d5ef9021773104650aa9af2f7"
+  },
+  {
+    "file": "experiments/multitemp/pbc/model_pbc_1row_sliding.py",
+    "source": "archive-source/multitemp/pbc/model_pbc_1row_sliding.py",
+    "sha256": "585801899fbfcbdc86d23dcc893a2f9bb4e86ce789d107ecf03684220d6755be"
+  },
+  {
+    "file": "experiments/multitemp/pbc/utils.py",
+    "source": "archive-source/multitemp/pbc/utils.py",
+    "sha256": "fcc2faa6a8c716a248275c52bab420954525da6452530b19670587b83aad5253"
+  },
+  {
+    "file": "experiments/multitemp/pbc/model_pbc_benchmark.py",
+    "source": "archive-source/multitemp/pbc/model_pbc_benchmark.py",
+    "sha256": "8e93195339cd3e2f52340c13dbdd05acb392408855d270e027a7c9bf51eed9b6"
+  },
+  {
+    "file": "experiments/multitemp/pbc/args.py",
+    "source": "archive-source/multitemp/pbc/args.py",
+    "sha256": "6fec0a571cb17876b71c79834861864d00b714d79bf0e3f04b79ac2809fc0e89"
+  },
+  {
+    "file": "experiments/multitemp/pbc/ais.py",
+    "source": "archive-source/multitemp/pbc/ais.py",
+    "sha256": "2a3b38fe0dee5102d505feb1ac29572f0df61da9dd7ce71add19fd02aea7f74f"
+  },
+  {
+    "file": "experiments/multitemp/pbc/pbc_exact.py",
+    "source": "archive-source/multitemp/pbc/pbc_exact.py",
+    "sha256": "a9fd6195ec8e8d7c5a0695eccb3116c4734967aeb0705a05e1ba6d4537dbc939"
+  },
+  {
+    "file": "experiments/multitemp/pbc/ais_mixture.py",
+    "source": "archive-source/multitemp/pbc/ais_mixture.py",
+    "sha256": "d768d004ee05a32b6e299a7d193fc697d70e83d0a9115d583e33f711f52dcdce"
+  },
+  {
+    "file": "experiments/multitemp/pbc/ess.py",
+    "source": "archive-source/multitemp/pbc/ess.py",
+    "sha256": "edb538751a2a6327c225765c8406f699201ee6070e3b52742c7126935d41d0e0"
+  },
+  {
+    "file": "experiments/multitemp/pbc/estimate_observables.py",
+    "source": "archive-source/multitemp/pbc/estimate_observables.py",
+    "sha256": "382f2954222817eba30c1fdfbd24908e93301b0fbd624ec994734e59a15161ac"
+  },
+  {
+    "file": "experiments/multitemp/pbc/free_energy_resample.py",
+    "source": "archive-source/multitemp/pbc/free_energy_resample.py",
+    "sha256": "90c5aed5fd3e11bbd8454273f63e334e7cc280e7ac04afacbeda7465f5e62ac9"
+  },
+  {
+    "file": "experiments/multitemp/pbc/main_pbc_1row_sliding.py",
+    "source": "archive-source/multitemp/pbc/main_pbc_1row_sliding.py",
+    "sha256": "d6529a70065fc4c18eaf9485b704df57ca7e1715ca5f217bcd34177a480f8db7"
+  },
+  {
+    "file": "vendor/pykacward/LICENSE",
+    "source": "archive-source/pykacward-dev-gpu/LICENSE",
+    "sha256": "add5d483e59c010caf05f1d0e69609ad001ba30b04c669cb32c726a2b6ce6bcc"
+  },
+  {
+    "file": "vendor/pykacward/pyproject.toml",
+    "source": "archive-source/pykacward-dev-gpu/pyproject.toml",
+    "sha256": "0709bc71d3d04f8e1fa09a21823139e1706b00cc01dbd7bacc79332e8a7c4926"
+  },
+  {
+    "file": "vendor/pykacward/README.md",
+    "source": "archive-source/pykacward-dev-gpu/README.md",
+    "sha256": "95aff42d9e79c485de37f719cfc682fa49fd8f0808c449cfbbd46cfc60fe61e4"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_general_planar.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_general_planar.py",
+    "sha256": "d0622ce833de4bc1d2860cfea378ae7e9a5fa6f2e3f8f43ad426559cda854ba7"
+  },
+  {
+    "file": "vendor/pykacward/tests/conftest.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/conftest.py",
+    "sha256": "9b232943df0f0c43f20ecad560fe314eff1629914c49ec86afe175263effbdee"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_grid.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_grid.py",
+    "sha256": "c7778ef8e498ddf47a8653ebdf36f222b7135739f00aa7592fe148e05ba7c3ee"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_internal_energy.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_internal_energy.py",
+    "sha256": "0e9ba57b1eb1868dfad7bcfe24be77897e5f568a5c1f36ae0ef929c88522ef98"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_lnz.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_lnz.py",
+    "sha256": "94544d4d9c7562f553d7b0aa5853451ed36ca1f30a18ad6d91c9f11467e88dc0"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_lattice.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_lattice.py",
+    "sha256": "fba07bba01162cc68555460adb76f95efe9f7006b18ccf6cb4b0adb71be6046a"
+  },
+  {
+    "file": "vendor/pykacward/tests/test_specific_heat.py",
+    "source": "archive-source/pykacward-dev-gpu/tests/test_specific_heat.py",
+    "sha256": "090ec53088e2ae37b1cf4f10bd984b5129b00790d35a1c98fa6ae00ebe13710d"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/_math.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/_math.py",
+    "sha256": "5b73c02f3874c0499765ebe25d51ead19994d9fdddd4b31ff1da76c0a902391c"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/_bmatrix.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/_bmatrix.py",
+    "sha256": "d4cf4a8d6a9d01ad651123e0e036cce6412015b719a37189d513cfbad2f2535c"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/_graph.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/_graph.py",
+    "sha256": "bb013572b1807b0fa44f02b583bcf7cabe93ec6d122a1528b1cc817e5529f5af"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/__init__.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/__init__.py",
+    "sha256": "d9aa96ac522f002669eacdc021794caf031636c81cc3cf43d908d2939e250d37"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/partition_func.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/partition_func.py",
+    "sha256": "c4b91207f9bb901ebd36adcf7a25cc71340b9de5cd3d75d76d4d00cb232421ce"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/_core.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/_core.py",
+    "sha256": "3e3e7d1e1f0aaa081f389cb86abf740e94c7a4f28a970261fa6d900dea7fabfd"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/_batched.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/_batched.py",
+    "sha256": "4e44b0763596fa98e0b0ecd46e95f4cc2a2c973e652a30ff9f0325cb3e3aca18"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/lattice.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/lattice.py",
+    "sha256": "c0a6527f85c77c47593fa709d726b19afa3152951b7c6ec6f40922c0c454822c"
+  },
+  {
+    "file": "vendor/pykacward/src/pykacward/sampler.py",
+    "source": "archive-source/pykacward-dev-gpu/src/pykacward/sampler.py",
+    "sha256": "84be95f0df6c77fc0bb39a67eaed51c85ea731c51fcb20ac0a4a294ffd8c0c5a"
+  },
+  {
+    "file": "data/zero_field/L16_observables_2/L16_OBC_multitemp_seed11_observables.txt",
+    "source": "archive-source/flash_van/out/L16_observables_2/L16_OBC_multitemp_seed11_observables.txt",
+    "sha256": "7867934825fb268a6333f0f4be73e39ca0451928939a1d82b30512cce58878fd"
+  },
+  {
+    "file": "data/zero_field/L16_observables_2/training_points_cv.txt",
+    "source": "archive-source/flash_van/out/L16_observables_2/training_points_cv.txt",
+    "sha256": "653ad69a64026203244f8dc412057b451ffd0eaa95348b3e6070cacb43eaf87d"
+  },
+  {
+    "file": "data/zero_field/L16_observables_2/L16_OBC_multitemp_seed11_summary.txt",
+    "source": "archive-source/flash_van/out/L16_observables_2/L16_OBC_multitemp_seed11_summary.txt",
+    "sha256": "85d7d4dff672154c195fae2b6d73a94683e8e0746b3da54b8858d512e846f0b1"
+  },
+  {
+    "file": "data/zero_field/L16_observables_2/specific_heat_data.txt",
+    "source": "archive-source/flash_van/out/L16_observables_2/specific_heat_data.txt",
+    "sha256": "1bc01b82d27566a40e69d175721b232cd8eaba743e85cbd0f174e4af139429b3"
+  },
+  {
+    "file": "data/zero_field/L16_observables_2/L16_OBC_multitemp_seed11_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L16_observables_2/L16_OBC_multitemp_seed11_vfe_multitemp.txt",
+    "sha256": "4c79a5c70165ef9bf83f7930286bd01dec092a682f653ae0b676ca42d088ecf6"
+  },
+  {
+    "file": "data/zero_field/L32_observables/L32_OBC_multitemp_seed7_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L32_observables/L32_OBC_multitemp_seed7_vfe_multitemp.txt",
+    "sha256": "574eedc3d02afa639d7d45d3721f5df2e792150a64118906d316f435325a29d7"
+  },
+  {
+    "file": "data/zero_field/L32_observables/training_points_cv.txt",
+    "source": "archive-source/flash_van/out/L32_observables/training_points_cv.txt",
+    "sha256": "f106344cf0f997ba5c2a4842eb1ac6932fdeb25747117622e16390ff7678303d"
+  },
+  {
+    "file": "data/zero_field/L32_observables/L32_OBC_multitemp_seed7_summary.txt",
+    "source": "archive-source/flash_van/out/L32_observables/L32_OBC_multitemp_seed7_summary.txt",
+    "sha256": "f555677152b380efbc696eea76fc153e61e3b9c5743c20c865299535c1dc3735"
+  },
+  {
+    "file": "data/zero_field/L32_observables/L32_OBC_multitemp_seed7_observables.txt",
+    "source": "archive-source/flash_van/out/L32_observables/L32_OBC_multitemp_seed7_observables.txt",
+    "sha256": "6db54b7e2517332891484577396fa310602107eeb171c21bdfdf4a5df2c96d03"
+  },
+  {
+    "file": "data/zero_field/L32_observables/specific_heat_data.txt",
+    "source": "archive-source/flash_van/out/L32_observables/specific_heat_data.txt",
+    "sha256": "17bd6ef6a78922a8ac8e27bc1887a120b728662c8828d72eaab3757c00257e13"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/alpha_matrix.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/alpha_matrix.txt",
+    "sha256": "3f4fc8c745c8ca6fbfe67c78d2126f733872d128db8220646883707b466322d2"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/uniform_ess_results.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/uniform_ess_results.txt",
+    "sha256": "0b5cda9d69f91c9e4e550c3b55267476c2d54f0a86797aa35499295620eb48e3"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/normalized_ess_results_training.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/normalized_ess_results_training.txt",
+    "sha256": "18230da62e66d80989ecbe48aaa34c913407cf686afc6bb944728cf97bfe9156"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/L64_OBC_multitemp_seed11_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/L64_OBC_multitemp_seed11_vfe_multitemp.txt",
+    "sha256": "2f37bdb37f8c8449913dec68b70bf69fcdf3d245d5963794ea33f7616386c53b"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/training_points_cv.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/training_points_cv.txt",
+    "sha256": "e6b8d3ca69b66db2aa4c7768aa4369656f08005603979b4a10c626f1bb6ea99b"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/free_energy_results.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/free_energy_results.txt",
+    "sha256": "747f352e1e6434677c381f5d47845e68d16c5eb078f04b1bcc2b498ba637d1d9"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/L64_OBC_multitemp_seed11_observables.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/L64_OBC_multitemp_seed11_observables.txt",
+    "sha256": "c27e4b4bf446ef9ab612e68a2c1c8c900186680dda9e9db02a0a1de035a67470"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/estimate_observables_fixed.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/estimate_observables_fixed.txt",
+    "sha256": "d9a50f4eed6e67a40c09e2b67f5bbec704d270131cbc688f5d5eae741fcdc10e"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/uniform_ess_results_training.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/uniform_ess_results_training.txt",
+    "sha256": "30ba806b5794934adc5150c72a3bc2a18b1ac2bf7cdbdd8fb266e258d3232a98"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/specific_heat_data.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/specific_heat_data.txt",
+    "sha256": "8af3ace3012859a7599cf36b776c0045ceaf67d180d7fa8cc6b3708f82212a53"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/normalized_ess_results.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/normalized_ess_results.txt",
+    "sha256": "540ab979000a4daac634eb7fef7d47239e7419bb0f005fbfc55ae25299ef58bb"
+  },
+  {
+    "file": "data/zero_field/L64_observables_2/L64_OBC_multitemp_seed11_summary.txt",
+    "source": "archive-source/flash_van/out/L64_observables_2/L64_OBC_multitemp_seed11_summary.txt",
+    "sha256": "4b44a77e1d6c96d7216582ee9e88d802cc767b8001af6b8d40784f55402ae7b8"
+  },
+  {
+    "file": "data/zero_field/L64_observables_3/L64_OBC_multitemp_seed7_observables.txt",
+    "source": "archive-source/flash_van/out/L64_observables_3/L64_OBC_multitemp_seed7_observables.txt",
+    "sha256": "959238865010864e78905c01c2bd4cfb77e3121c048a342e85c02215da427587"
+  },
+  {
+    "file": "data/zero_field/L64_observables_3/L64_OBC_multitemp_seed7_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L64_observables_3/L64_OBC_multitemp_seed7_vfe_multitemp.txt",
+    "sha256": "be69fde02cbda079441d6c730d338452633bad1877fcf0425fea74960036e818"
+  },
+  {
+    "file": "data/zero_field/L64_observables_3/L64_OBC_multitemp_seed7_summary.txt",
+    "source": "archive-source/flash_van/out/L64_observables_3/L64_OBC_multitemp_seed7_summary.txt",
+    "sha256": "dd253df117b49c0730e3824c182c40c42897acd510b8ea83361ef879582713bc"
+  },
+  {
+    "file": "data/zero_field/L64_observables_4/L64_OBC_multitemp_seed25_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L64_observables_4/L64_OBC_multitemp_seed25_vfe_multitemp.txt",
+    "sha256": "5eadee1c96dc76e1f78559fa0ff7fad69c23c1ab96cf7497ac90c6b7957f726f"
+  },
+  {
+    "file": "data/zero_field/L64_observables_4/L64_OBC_multitemp_seed25_observables.txt",
+    "source": "archive-source/flash_van/out/L64_observables_4/L64_OBC_multitemp_seed25_observables.txt",
+    "sha256": "9630655c2d951d551f09485143eee4d9907163a2fad489ba8e056393822c2fe2"
+  },
+  {
+    "file": "data/zero_field/L64_observables_4/L64_OBC_multitemp_seed25_summary.txt",
+    "source": "archive-source/flash_van/out/L64_observables_4/L64_OBC_multitemp_seed25_summary.txt",
+    "sha256": "8284ded81e2c8bde0f0de4913e1bd8f21d3bba17bf3562915f1d9b2590f90b1a"
+  },
+  {
+    "file": "data/zero_field/L64_observables_5/L64_OBC_multitemp_seed24_summary.txt",
+    "source": "archive-source/flash_van/out/L64_observables_5/L64_OBC_multitemp_seed24_summary.txt",
+    "sha256": "275385c94fdcbad9ae4081f336cc8e63448a380b07d1866728dbfcbda1547344"
+  },
+  {
+    "file": "data/zero_field/L64_observables_5/L64_OBC_multitemp_seed24_vfe_multitemp.txt",
+    "source": "archive-source/flash_van/out/L64_observables_5/L64_OBC_multitemp_seed24_vfe_multitemp.txt",
+    "sha256": "640debf1a696d08fc1a5f6d2c5f7f36501f6c80e46e9c38af1f43f91f0556182"
+  },
+  {
+    "file": "data/zero_field/L64_observables_5/L64_OBC_multitemp_seed24_observables.txt",
+    "source": "archive-source/flash_van/out/L64_observables_5/L64_OBC_multitemp_seed24_observables.txt",
+    "sha256": "24f729840bfa920bd095ecc9d6e768c85f642a466185ec84172a6b9f44c886df"
+  },
+  {
+    "file": "data/zero_field/bootstrap/bootstrap_L16_PBC.txt",
+    "source": "archive-source/flash_van/out/bootstrap/bootstrap_L16_PBC.txt",
+    "sha256": "4e7aad52a83b5eecf8472ecdaa0a47bfd8021134c37cd36f8336747d15eb880e"
+  },
+  {
+    "file": "data/zero_field/bootstrap/bootstrap_L64_OBC.txt",
+    "source": "archive-source/flash_van/out/bootstrap/bootstrap_L64_OBC.txt",
+    "sha256": "4b4b7a496d2739dd63689bbdf01d19e5a3e80c45a756203f26e4fc42ef14fd51"
+  },
+  {
+    "file": "data/field2d/plane_mh_ess_plane.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plane_mh_ess_plane.txt",
+    "sha256": "97cc20c9648a2a5db72390a410cd197e7bc133c5eab1051c2356908157f870bd"
+  },
+  {
+    "file": "data/field2d/plane_uni_ess_plane.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plane_uni_ess_plane.txt",
+    "sha256": "74f60c52fb36d285acd7845487201e3dbdae7a766bb4486cd5affe3c4e59dedf"
+  },
+  {
+    "file": "data/field2d/field_dense_mh.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/field_dense_mh.txt",
+    "sha256": "7d5244d32b06d1d28aae7af28be0022b13bcd5152ab0502409cde1e95c089921"
+  },
+  {
+    "file": "data/field2d/response_extra_20261011.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/response_extra_20261011.txt",
+    "sha256": "602a6cd293c71712c4de4e4a8d05e2ad942d72e4d70cf9532d1e612413563919"
+  },
+  {
+    "file": "data/field2d/ess_full_bootstrap_2d.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/ess_full_bootstrap_2d.npz",
+    "sha256": "1586deb2698642ea746fb22f3b236cacd9f51e485e755aab74529ffdcf1065dc"
+  },
+  {
+    "file": "data/field2d/anchors.txt",
+    "source": "data/field_anchors.txt",
+    "sha256": "8feda9a0f3626dd878f080d26948150f203e02c1ac518134111261b8c6c1a256"
+  },
+  {
+    "file": "data/field3d/ising3d_exact_magnetization.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/ising3d_exact_magnetization.txt",
+    "sha256": "efef8e2f203be96c36a10a93110119ec6d4044dfbfe19cae3c3baf699657a9cd"
+  },
+  {
+    "file": "data/field3d/ess_full_bootstrap_3d.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/ess_full_bootstrap_3d.npz",
+    "sha256": "4ba70586e1660822644dcea912fade2bb78930fd8878d287f282334af4de7e56"
+  },
+  {
+    "file": "data/field3d/ess_protocol_3d.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/ess_protocol_3d.json",
+    "sha256": "b553cfeb4714c1664d3247486af3ecd296ec5648e2e46f5899ffaae2946fb6d0"
+  },
+  {
+    "file": "data/field3d/plane.json",
+    "source": "archive-source/flash_van/ising3d/out/amis_L4_field2d.json",
+    "sha256": "94071d16835afa42faa038da4aa1357f197e8d5d66252f31292005db0a00d873"
+  },
+  {
+    "file": "data/xy/xy_ti_reference.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/xy_ti_reference.txt",
+    "sha256": "acd21bd7084ee875db5f56af9e9145c2f83d4c61df8b3600e53db03a9feeee80"
+  },
+  {
+    "file": "data/xy/xy_amis_continuous.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/xy_amis_continuous.txt",
+    "sha256": "b8f289216f1971683d32b16cbc7812c59f0ea8251ed3c158839c13490fb72cc3"
+  },
+  {
+    "file": "data/xy/xy_relative_error_ci.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/xy_relative_error_ci.txt",
+    "sha256": "7dc28671b02ca0f90744e8911a85d243d92fecf3ad7b2d2c5e1ab9d51c355d40"
+  },
+  {
+    "file": "data/xy/xy.txt",
+    "source": "data/xy/xy.txt",
+    "sha256": "129f22c6a66061b2298423af666ae3db91c8d117bfcf63948b194a2b60b44b1d"
+  },
+  {
+    "file": "data/fa/summary.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/summary.json",
+    "sha256": "102e6e6278ca34168221fc4e1f993045040e053d37842303da4dba7bde1ea3f0"
+  },
+  {
+    "file": "data/fa/full_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/full_bootstrap.npz",
+    "sha256": "4310962d570f73af79272d6e69dcd40a2bb73bcd913dc2da2cf56fa2a985be96"
+  },
+  {
+    "file": "data/fa/likelihood_validation.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/likelihood_validation.json",
+    "sha256": "edfe7f84a2f75b81292d2555616aca8dd4c45c4d29c15dea4c75d41c1e8598d2"
+  },
+  {
+    "file": "data/fa/exact_grid81.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/exact_grid81.npz",
+    "sha256": "37bbfebaf74fb0cef09508e0f1a69a2719febb2b48c00e0ff3d5c790d2ad25a1"
+  },
+  {
+    "file": "data/fa/main_results.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/main_results.txt",
+    "sha256": "9b789b890e063083327a7bba87630db2d5db6d7e05b192786b3fe645b5efd43e"
+  },
+  {
+    "file": "data/fa/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/protocol.json",
+    "sha256": "f2359df3c195aba0c178c57a5fe188c361997601bd18669a3787bbc4f0204ffb"
+  },
+  {
+    "file": "data/fa/ess_mean_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/ess_mean_bootstrap.npz",
+    "sha256": "7b58fbe06acbefe41f61b1987a97b18359c762cc7c11c32b40652d2e93e5fc2d"
+  },
+  {
+    "file": "data/fa/seed_2026101211/joint_main.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101211/joint_main.txt",
+    "sha256": "547c05e9535073eafc4af70166c57fb61256aa814bea7ef7366e445f40c2b038"
+  },
+  {
+    "file": "data/fa/seed_2026101211/joint_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101211/joint_bootstrap.npz",
+    "sha256": "5cf7c9016b8412cef925979fed7aea40ebc4e48db76a908231b8cdbd8d4fb860"
+  },
+  {
+    "file": "data/fa/seed_2026101211/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101211/protocol.json",
+    "sha256": "6581ec7e174a0554ae6ea42dfdf6891f041710072f9f131bb53fa80a24627671"
+  },
+  {
+    "file": "data/fa/seed_2026101212/joint_main.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101212/joint_main.txt",
+    "sha256": "c7e0fda02cc30d0031607830f4018a59f9bd533a3ed97ba323c2232f8baef63b"
+  },
+  {
+    "file": "data/fa/seed_2026101212/joint_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101212/joint_bootstrap.npz",
+    "sha256": "cd42585338313974d925e17d7fdcb4bd023f95598dabb5e3d4dae0d067492bad"
+  },
+  {
+    "file": "data/fa/seed_2026101212/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101212/protocol.json",
+    "sha256": "d9220637fb641541e4be4e6a1653fdce2216adf4169a21ce7713d4e8e75cd0b4"
+  },
+  {
+    "file": "data/fa/seed_2026101213/joint_main.txt",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101213/joint_main.txt",
+    "sha256": "ddf4526f2b0b2f16d99a21453824aeec260ff3054cc355a4d800597b62c96feb"
+  },
+  {
+    "file": "data/fa/seed_2026101213/joint_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101213/joint_bootstrap.npz",
+    "sha256": "4dfdf01b5d4a1040fa987d38ad7a446cc09e1fbd1f8443fe9319724801b8ddf5"
+  },
+  {
+    "file": "data/fa/seed_2026101213/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/KCM_MLP6000_data/seed_2026101213/protocol.json",
+    "sha256": "9a1840018798f51e013b125710c294d1b6a0acc1792ad687217f202829e65e7e"
+  },
+  {
+    "file": "data/wpe/audit.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/audit.json",
+    "sha256": "760b9f1da945509e871378db2ca2ec6d090173907dcad8a4f91124d3a12151c2"
+  },
+  {
+    "file": "data/wpe/plan.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/plan.json",
+    "sha256": "d339b37dedc68683502e2efefe106c5aece58d10e201bbeefd5fe41ccbf5605d"
+  },
+  {
+    "file": "data/wpe/figure_summary.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/figure_summary.json",
+    "sha256": "82b79f2e953495333b3a3acf41a6aafade4df37a54ac7006a525b7dff79e82a2"
+  },
+  {
+    "file": "data/wpe/cold/full_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/full_bootstrap.npz",
+    "sha256": "8bfaad76638c38231f9d9a284699d1caa3741927be6e1041932b3acfe84cc77c"
+  },
+  {
+    "file": "data/wpe/cold/figure_values.csv",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/figure_values.csv",
+    "sha256": "b579df0bf4ed79524b67495cec705e0ce52685ac07786a9b5820f75d7b455794"
+  },
+  {
+    "file": "data/wpe/cold/baseline.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/baseline.npz",
+    "sha256": "4e286274bf303335d22603b2c0a7ae511b926965d4d8d572b3e8ce47a50aff3a"
+  },
+  {
+    "file": "data/wpe/cold/training_summary.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/training_summary.json",
+    "sha256": "ed1e5d467a86e27187dfeedf9ba5fea6e96c9eda7b98913fabdac66eb5273d16"
+  },
+  {
+    "file": "data/wpe/cold/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/protocol.json",
+    "sha256": "d1b0da6d20dc15ca15e734555028aad8f51d4be48d01f7e6143e94b33ba3b04f"
+  },
+  {
+    "file": "data/wpe/cold/training_config.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/cold/training_config.json",
+    "sha256": "d7b9a694fa8c62879ac3630a463988eb7e6b50c88678ede36f7434753490a607"
+  },
+  {
+    "file": "data/wpe/warm/full_bootstrap.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/full_bootstrap.npz",
+    "sha256": "8c75d863d0c8cd802d416ff2040732a56ede26fbac954725c9a86e1806f16722"
+  },
+  {
+    "file": "data/wpe/warm/figure_values.csv",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/figure_values.csv",
+    "sha256": "37113ae7b7533790971b368f2dc91700466951aaff8ae74a02762d13f2a2103e"
+  },
+  {
+    "file": "data/wpe/warm/baseline.npz",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/baseline.npz",
+    "sha256": "e92ebfd8e36af78fb26efcd1593af0f0c6c8882db1ea7ee65dd7a0a66d3b9898"
+  },
+  {
+    "file": "data/wpe/warm/training_summary.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/training_summary.json",
+    "sha256": "ca140d60d94e59cec51641abd944ad5f4cd3387ccbb2f530c192c8538195dbad"
+  },
+  {
+    "file": "data/wpe/warm/protocol.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/protocol.json",
+    "sha256": "ecda822805a55c9f4bcc3c9074c33d5c87bcaecaccc70c5c3de3bf5137ebc4b0"
+  },
+  {
+    "file": "data/wpe/warm/training_config.json",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/outputs/figures/WPE_single360k_data/warm/training_config.json",
+    "sha256": "5cd39755f92553dc568f6d4c2b83ac183f1681bc3e8ed68b48e74bce39986bf6"
+  },
+  {
+    "file": "provenance/original_plotting/plot_field_candidate.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plot_field_candidate.py",
+    "sha256": "686b80a54f351204ed3529a5e964ec7c7cdf6c85d58c233ce9dac4b46459228b"
+  },
+  {
+    "file": "provenance/original_plotting/plot_3d_field_candidate_v1.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plot_3d_field_candidate_v1.py",
+    "sha256": "afe9ecac7382152a798503364aef38a523bf8dcc8b24c101a386a3d3b35ed4bd"
+  },
+  {
+    "file": "provenance/original_plotting/plot_kcm_mlp6000.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plot_kcm_mlp6000.py",
+    "sha256": "d23d24751da820cc9cb8fd1f4fdf58193b004c25e4538ecac9a11b5943d04007"
+  },
+  {
+    "file": "provenance/original_plotting/plot_wpe_single360k.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plot_wpe_single360k.py",
+    "sha256": "80c3f13bfca535d62df3038c6732b08fe02b8992644a480afd27de7ce8807fc9"
+  },
+  {
+    "file": "provenance/original_plotting/plot_xy_vertical_legend.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/plot_xy_vertical_legend.py",
+    "sha256": "375aad74d361e0b08f751562e11d7faa2651c7b1171d0392bd5721316cf515d4"
+  },
+  {
+    "file": "provenance/original_plotting/reference_3d_field.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/reference_3d_field.py",
+    "sha256": "9741dfe77da7ba0161d583e873363cc660950afcb5018dda7a28c1225d0f0ebe"
+  },
+  {
+    "file": "provenance/original_plotting/assemble_kcm_mlp6000.py",
+    "source": "local-workspace/Documents/Codex/2026-10-09/nips-rebuttal-markdown-rebuttal-chatgpt-prx-8/work/figure_review/assemble_kcm_mlp6000.py",
+    "sha256": "eb7fc8cb9ca21cee15b4fc99e15cf81bf2dccaee6e19084033f1397803ece33a"
+  }
+]

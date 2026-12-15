@@ -1,0 +1,100 @@
+{
+  "fig1_free_energy.pdf": {
+    "page_inches": [
+      7.0,
+      2.6500000423855252
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "EUPODS+STIXNonUnicode-Italic",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "fig_van_anchors.pdf": {
+    "page_inches": [
+      3.375,
+      2.5500000847710504
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic"
+    ]
+  },
+  "ising3d_field.pdf": {
+    "page_inches": [
+      7.0,
+      5.100000169542101
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "wpe_single.pdf": {
+    "page_inches": [
+      7.0,
+      2.6500000423855252
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "xy_continuous.pdf": {
+    "page_inches": [
+      3.375,
+      2.5500000847710504
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic"
+    ]
+  },
+  "fig2_observables.pdf": {
+    "page_inches": [
+      7.0,
+      2.6500000423855252
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "fa_neural.pdf": {
+    "page_inches": [
+      7.0,
+      2.6500000423855252
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "ising2d_field.pdf": {
+    "page_inches": [
+      7.0,
+      5.100000169542101
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  },
+  "fig3_efficiency.pdf": {
+    "page_inches": [
+      7.0,
+      2.25
+    ],
+    "fonts": [
+      "CZRBLR+STIXGeneral-Regular",
+      "FTXWZA+STIXGeneral-Italic",
+      "FWBXUE+STIXGeneral-Bold"
+    ]
+  }
+}

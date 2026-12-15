@@ -1,0 +1,22 @@
+{
+  "mode": "3d",
+  "seed": 20261011,
+  "n_boot": 200,
+  "n_anchor": 35,
+  "samples_per_anchor": 4000,
+  "adaptive_n_used": 92000,
+  "uniform_n_used": 140000,
+  "trained_network_fixed": true,
+  "pool_resampling": "with replacement within each anchor",
+  "shared_bootstrap_pool_across_all_targets": true,
+  "adaptive_steps": [
+    "estimate MH dwell counts",
+    "reallocate samples by dwell counts",
+    "evaluate weights with adaptive mixture denominator"
+  ],
+  "bootstrap_mh_steps_equal_main": true,
+  "ci": "95% percentile",
+  "mean_definition": "unweighted average over original 21 B targets",
+  "pool_path": "archive-source/flash_van/ising3d/out/field_pool_seed20261011.npz",
+  "pool_sha256": "c42077f3044022fc2310f26c67003bc320e943181d9aa79a6e0a94e6125e41b5"
+}

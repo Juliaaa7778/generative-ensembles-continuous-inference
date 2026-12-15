@@ -1,0 +1,15 @@
+{
+  "n_boot": 200,
+  "seed": 2026101212,
+  "n_anchors": 21,
+  "n_per": 10000,
+  "pool_size": 210000,
+  "mh_steps": 210000,
+  "target_points": 81,
+  "trained_network_fixed": true,
+  "shared_resampled_pool_across_targets": true,
+  "resampling": "within anchor, rerun MH, reallocate by dwell counts, adaptive denominator",
+  "ci": "pointwise 95% percentile, conditional on frozen trained network",
+  "original_and_bootstrap_same_budget": true,
+  "plotted_curve_smoothing": false
+}

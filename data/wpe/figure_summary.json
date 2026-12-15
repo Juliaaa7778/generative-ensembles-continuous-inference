@@ -1,0 +1,30 @@
+{
+  "warm": {
+    "min_relerr": 6.270748542964781e-10,
+    "median_relerr": 6.281717954190705e-06,
+    "max_relerr": 3.3395049329261156e-05,
+    "max_error_bootstrap_upper": 9.831253245620646e-05,
+    "inset_ylim": [
+      1e-10,
+      0.0001
+    ],
+    "n_beta": 71,
+    "all_values_visible": true,
+    "mean_ess_fraction": 0.9795828572819733,
+    "min_ess_fraction": 0.9292050871723918
+  },
+  "cold": {
+    "min_relerr": 5.475455834101079e-08,
+    "median_relerr": 2.5031245228303117e-06,
+    "max_relerr": 2.158530479500041e-05,
+    "max_error_bootstrap_upper": 4.2385791798242927e-05,
+    "inset_ylim": [
+      1e-08,
+      0.0001
+    ],
+    "n_beta": 101,
+    "all_values_visible": true,
+    "mean_ess_fraction": 0.9827746170903745,
+    "min_ess_fraction": 0.941259802783731
+  }
+}

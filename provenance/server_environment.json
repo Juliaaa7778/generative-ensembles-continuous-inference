@@ -1,0 +1,15 @@
+{
+  "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.6.0+cu126",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "pandas": "3.0.0",
+    "networkx": "3.6.1",
+    "tqdm": "4.67.3",
+    "numba": "not installed; not needed by validated final entry points",
+    "fire": "0.7.1"
+  }
+}

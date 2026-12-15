@@ -1,0 +1,202 @@
+[
+  {
+    "experiment": "ising16-obc",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-obc",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-obc",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising32-obc",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising32-obc",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising32-obc",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc-seed7",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc-seed25",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising64-obc-seed24",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-pbc",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-pbc",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-pbc",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "ising16-pbc",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field2d",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field2d",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field2d",
+    "stage": "reference",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field2d",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field2d",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field3d",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field3d",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field3d",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field3d",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "field3d",
+    "stage": "reference",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "xy",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "xy",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "xy",
+    "stage": "reference",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "xy",
+    "stage": "evaluate",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "xy",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "fa",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "fa",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "fa",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "fa",
+    "stage": "reference",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "wpe",
+    "stage": "prepare",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "wpe",
+    "stage": "train",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "wpe",
+    "stage": "pool",
+    "status": "dry-run passed"
+  },
+  {
+    "experiment": "wpe",
+    "stage": "bootstrap",
+    "status": "dry-run passed"
+  }
+]

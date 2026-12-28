@@ -114,7 +114,7 @@ leg = ax.legend(handles=handles, loc='upper left', frameon=False,
                 columnspacing=.7,handletextpad=.5,fontsize=8)
 ax.add_artist(leg)
 ax.legend(handles=[Line2D([], [], ls='none', marker='o', ms=1.8, mfc=gray,
-                          mec=gray, mew=0, label='MH-AMIS'),
+                          mec=gray, mew=0, label='Uni-MIS'),
                    Line2D([], [], color=gray, lw=1.1, label='Exact reference')],
            loc='lower right', frameon=False, labelspacing=.35, handlelength=2.1,
            borderaxespad=.35)
@@ -124,8 +124,8 @@ ax.set_yticks([-1,-.5,0,.5,1])
 
 ax = axes[3]
 summary = {}
-for table, tag, color, style, label in [(mh, 'mh', green, '-', 'MH-AMIS'),
-                                      (uni, 'uni', gray, '-', 'Uniform mixture')]:
+for table, tag, color, style, label in [(mh, 'mh', green, '-', 'Uni-MIS'),
+                                      (uni, 'uni', gray, '-', 'Uni-MIS')]:
     mean, lo, hi = ess_summary(table, tag)
     ax.fill_between(betas, lo, hi, color=color, alpha=.22, lw=0)
     for bound in (lo,hi):

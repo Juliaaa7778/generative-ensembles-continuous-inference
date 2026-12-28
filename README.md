@@ -10,17 +10,18 @@ Python 3.10 or later is recommended. The archived tables, bootstrap replicates, 
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-plot.txt
-python scripts/render_all.py
+python scripts/render_paper_figures.py
 ```
 
-This writes PDF and PNG files to `figures/`. Use `--figures 1 2 7` to render a subset. The included `scripts/check_release.py` checks canvas geometry, text bounds, and frozen input hashes.
+This writes the nine current PDF and PNG figures to `figures/`. The included `scripts/check_release.py` checks canvas geometry, text bounds, and frozen input hashes.
 
 ## Repository layout
 
 - `experiments/` contains model, sampling, inference, and reference implementations for the six benchmark families.
 - `experiments/online_l64_m0_200/` contains the independent online TA-MIS runner and Fig. 3 renderer.
-- `plotting/` contains the nine paper figure builders and shared style settings.
-- `data/` contains compact tables, exact references, and archived bootstrap arrays. Large model checkpoints and sample pools are distributed separately.
+- `plotting/` contains the current Uni-MIS paper figure builders and shared style settings.
+- `special/plotting/` and `special/data/` contain the archived FA, XY, 3D Ising, and WPE figure recipes and compact numerical inputs.
+- `data/` contains compact tables, exact references, and archived bootstrap arrays. `data/paper_final/` stores the final Fig. 3 bootstrap summaries and allocation weights used by the paper renderer. Large model checkpoints and sample pools are distributed separately.
 - `configs/` and `docs/` contain selected protocol settings and the pipeline guide.
 - `vendor/pykacward/` contains the separately attributed Kac–Ward implementation and its MIT license.
 
@@ -53,7 +54,7 @@ Install a CUDA-compatible PyTorch build for the host separately. The Python envi
 
 ## Reproducibility scope
 
-The nine paper figures can be rendered from the compact archived inputs. This repository consolidation did not retrain every neural model or regenerate every large sample pool. The missing historical PBC checkpoint/pool and the supplied VaTD comparison array are documented in [docs/VALIDATION.md](docs/VALIDATION.md). Reproduction claims should follow those recorded limits.
+The nine paper figures can be rendered from the compact archived inputs with `python scripts/render_paper_figures.py`. This repository consolidation did not retrain every neural model or regenerate every large sample pool. The missing historical PBC checkpoint/pool and the supplied VaTD comparison array are documented in [docs/VALIDATION.md](docs/VALIDATION.md). Reproduction claims should follow those recorded limits. Running the training workflows is separate and may require compatible checkpoints, large sample pools, and GPU resources.
 
 ## Data and model assets
 

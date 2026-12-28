@@ -1,11 +1,11 @@
 {
-  "fa_neural.pdf": "436894c3ac14dc721ce608aebb3416d664a17b6f9ac9781c846adcafd1493de3",
-  "fig1_free_energy.pdf": "3164912eac76798c23b1e7d10a4b22c9ba9d6f314cc433e0e7427bc49aef3b58",
-  "fig2_observables.pdf": "fe35538b2896089cc57076951b8297ed74717a2d0e67a796e8704103de746647",
-  "fig3_efficiency.pdf": "555e6c2000d2d511b3fa783faf14d868b7bcd6fc4b6efd10ee6b4998eefec401",
-  "fig_van_anchors.pdf": "08f3210e6a0a3f63160d99789c2b096b5488b1ffe3fa4ab688a853cb30c38afc",
-  "ising2d_field.pdf": "862bfbc7467edae46ec6908270cffdfa76232e1bc49f83c694801fcfa3bc5c38",
-  "ising3d_field.pdf": "b7a88b223dd5d736efa2f120abdc5e5daf336274a208355be5ad4cc082b55a9e",
-  "wpe_single.pdf": "0ed7f5722996e83abc8e579e7ba40d868d578b01118e72234f199ea0b605e2b8",
-  "xy_continuous.pdf": "2d7cef5ee77156ea14194ca9e1ebf3f4e7c180115ee0a744b65d2a43ea55c05d"
+  "fa_neural.pdf": "cd3c8601c8df38c7e44e789df01d9bb3b9563d30e083fbd5e2429ca798348192",
+  "fig1_free_energy.pdf": "2e5322ed561aae124042aa5942f8abeac752a633c785d07d991da9a7b1d9ea90",
+  "fig2_observables.pdf": "043743a1fb8fb96092c03eb5331a538fb8c58417d7cdd7988000047d2edd7215",
+  "fig3_efficiency.pdf": "b83565d3c2c7c67c1030bb2676034ef5897a7062c534a567734f787f88930997",
+  "fig_van_anchors.pdf": "654eaeea625f45eb400045e74c180b02a8d980be013ee1ce9afdd3b0cb2b31fe",
+  "ising2d_field.pdf": "4d2abcd03cd44afb7ec94726647590dd2363a7ef8b975269999e2efe4e019c87",
+  "ising3d_field.pdf": "ca4314687c7e8fd0adf74110c38e989e6356a9948b26ab14ec761cd20da40f7c",
+  "wpe_single.pdf": "20762a6f884377dd525043d06c9866d44d6863007697ba2bd2230c4bdfea6490",
+  "xy_continuous.pdf": "efed44d85c8ec314a6e85fd4e89e49520b5b452501751e1b2cfb609d7bf0be7e"
 }

@@ -5,7 +5,7 @@ from matplotlib.ticker import AutoMinorLocator,MaxNLocator
 from style import DATA,layout,label,colorbar,finish
 D=DATA/'zero_field/L64_observables_2'
 fig,axes=layout('B')
-for i,(tag,title) in enumerate([('normalized','MH-AMIS'),('uniform','Uni-AMIS')]):
+for i,(tag,title) in enumerate([('normalized','Uni-MIS'),('uniform','Uni-MIS')]):
  ax=axes[i];d=np.loadtxt(D/f'{tag}_ess_results.txt',skiprows=2);t=np.loadtxt(D/f'{tag}_ess_results_training.txt',skiprows=2)
  ax.plot(d[:,0],d[:,2],color='#1f77b4',label=title)
  ax.plot(t[:,0],t[:,2],ls='none',marker='o',ms=1.15,color='#d62728',label='VAN')

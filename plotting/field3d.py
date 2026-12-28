@@ -94,7 +94,7 @@ leg = ax.legend(handles=handles,loc='upper left',frameon=False,
                 handletextpad=.5,fontsize=8)
 ax.add_artist(leg)
 ax.legend(handles=[Line2D([],[],ls='none',marker='o',ms=1.8,mfc=gray,mec=gray,
-                          mew=0,label='MH-AMIS'),
+                          mew=0,label='Uni-MIS'),
                    Line2D([],[],color=gray,lw=1.1,label='Exact reference')],
           loc='lower right',frameon=False,labelspacing=.35,handlelength=2.1,
           borderaxespad=.35)
@@ -103,7 +103,7 @@ ax.set_xticks([-.1,-.05,0,.05,.1])
 ax.set_yticks([-1,-.5,0,.5,1])
 
 ax = axes[3]
-for method,color,label in [(0,green,'MH-AMIS'),(1,gray,'Uniform mixture')]:
+for method,color,label in [(0,green,'Uni-MIS'),(1,gray,'Uni-MIS')]:
     ax.fill_between(betas,ess['low'][:,method],ess['high'][:,method],
                     color=color,alpha=.22,lw=0)
     for bound in ['low','high']:

@@ -1,0 +1,674 @@
+[
+  {
+    "figure": "fig1_free_energy",
+    "canvas_inches": [
+      7.0,
+      2.65
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "Exact",
+        "Uni-MIS",
+        "VaTD"
+      ],
+      [
+        "Exact",
+        "Uni-MIS",
+        "95% bootstrap CI"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "Exact",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "Uni-MIS",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "VaTD",
+        "color": "#c85a32",
+        "style": "-."
+      },
+      {
+        "label": "_child0",
+        "color": "#c85a32",
+        "style": "-."
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "Exact",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "Uni-MIS",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child0",
+        "color": "#1b7837",
+        "style": "-"
+      }
+    ],
+    "ess_axes": [],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "fig2_observables",
+    "canvas_inches": [
+      7.0,
+      2.65
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "VAN",
+        "Uni-MIS"
+      ],
+      [
+        "$L=16$",
+        "$L=32$",
+        "$L=64$",
+        "Uni-MIS",
+        "Exact",
+        "VAN"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "_child0",
+        "color": "#1b7837",
+        "style": "None"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child0",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child1",
+        "color": "#4d4d4d",
+        "style": "--"
+      },
+      {
+        "label": "_child3",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child4",
+        "color": "#4d4d4d",
+        "style": "--"
+      },
+      {
+        "label": "_child6",
+        "color": "#c85a32",
+        "style": "-"
+      },
+      {
+        "label": "_child7",
+        "color": "#4d4d4d",
+        "style": "--"
+      },
+      {
+        "label": "_child0",
+        "color": "#4d4d4d",
+        "style": "None"
+      },
+      {
+        "label": "_child1",
+        "color": "#4d4d4d",
+        "style": "-."
+      }
+    ],
+    "ess_axes": [],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "ising2d_field",
+    "canvas_inches": [
+      7.0,
+      5.1
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "$\\beta=0.20$",
+        "$\\beta=0.30$",
+        "$\\beta=0.44$",
+        "$\\beta=0.50$",
+        "$\\beta=0.60$",
+        "$\\beta=0.70$"
+      ],
+      [
+        "Uni-MIS",
+        "Exact reference"
+      ],
+      []
+    ],
+    "lines": [
+      {
+        "label": "_child2",
+        "color": "#1f77b4",
+        "style": "None"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child2",
+        "color": "#1b7837",
+        "style": "None"
+      },
+      {
+        "label": "_child3",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child4",
+        "color": "#4d4d4d",
+        "style": "None"
+      },
+      {
+        "label": "_child5",
+        "color": "#c85a32",
+        "style": "-"
+      },
+      {
+        "label": "_child6",
+        "color": "#c85a32",
+        "style": "None"
+      },
+      {
+        "label": "_child7",
+        "color": "#73a982",
+        "style": "-"
+      },
+      {
+        "label": "_child8",
+        "color": "#73a982",
+        "style": "None"
+      },
+      {
+        "label": "_child9",
+        "color": "#929292",
+        "style": "-"
+      },
+      {
+        "label": "_child10",
+        "color": "#929292",
+        "style": "None"
+      },
+      {
+        "label": "_child11",
+        "color": "#dda47b",
+        "style": "-"
+      },
+      {
+        "label": "_child12",
+        "color": "#dda47b",
+        "style": "None"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child2",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child3",
+        "color": "#1b7837",
+        "style": "--"
+      }
+    ],
+    "ess_axes": [
+      {
+        "ylim": [
+          0.0,
+          1.0
+        ],
+        "ticks": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "ylim": [
+          0.5152183145794736,
+          0.5315382491981854
+        ],
+        "ticks": [
+          0.52,
+          0.53
+        ]
+      }
+    ],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "fa_neural",
+    "canvas_inches": [
+      7.0,
+      2.65
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "Exact reference",
+        "Uni-MIS",
+        "95% bootstrap CI"
+      ],
+      [
+        "Uni-MIS",
+        "TA-MIS"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "_child1",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child3",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "Uni-MIS",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "TA-MIS",
+        "color": "#1b7837",
+        "style": "-"
+      }
+    ],
+    "ess_axes": [
+      {
+        "ylim": [
+          0.0,
+          1.0
+        ],
+        "ticks": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ]
+      }
+    ],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "xy_continuous",
+    "canvas_inches": [
+      3.375,
+      2.55
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "95% bootstrap CI",
+        "TI reference",
+        "Uni-MIS"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "TI reference",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "Uni-MIS",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      }
+    ],
+    "ess_axes": [],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "ising3d_field",
+    "canvas_inches": [
+      7.0,
+      5.1
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "$\\beta=0.15$",
+        "$\\beta=0.2125$",
+        "$\\beta=0.275$",
+        "$\\beta=0.3375$",
+        "$\\beta=0.4$"
+      ],
+      [
+        "Uni-MIS",
+        "Exact reference"
+      ],
+      [
+        "TA-MIS",
+        "Uni-MIS"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "_child2",
+        "color": "#1f77b4",
+        "style": "None"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child2",
+        "color": "#1b7837",
+        "style": "None"
+      },
+      {
+        "label": "_child3",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child4",
+        "color": "#4d4d4d",
+        "style": "None"
+      },
+      {
+        "label": "_child5",
+        "color": "#c85a32",
+        "style": "-"
+      },
+      {
+        "label": "_child6",
+        "color": "#c85a32",
+        "style": "None"
+      },
+      {
+        "label": "_child7",
+        "color": "#73a982",
+        "style": "-"
+      },
+      {
+        "label": "_child8",
+        "color": "#73a982",
+        "style": "None"
+      },
+      {
+        "label": "_child9",
+        "color": "#929292",
+        "style": "-"
+      },
+      {
+        "label": "_child10",
+        "color": "#929292",
+        "style": "None"
+      },
+      {
+        "label": "TA-MIS",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "Uni-MIS",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child2",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child3",
+        "color": "#1b7837",
+        "style": "--"
+      }
+    ],
+    "ess_axes": [
+      {
+        "ylim": [
+          0.0,
+          1.0
+        ],
+        "ticks": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "ylim": [
+          0.6685533760189029,
+          0.7209600837774003
+        ],
+        "ticks": [
+          0.69,
+          0.72
+        ]
+      }
+    ],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "wpe_single",
+    "canvas_inches": [
+      7.0,
+      2.65
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "Exact reference",
+        "Uni-MIS",
+        "95% bootstrap CI"
+      ],
+      [
+        "Exact reference",
+        "Uni-MIS",
+        "95% bootstrap CI"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "_child1",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child3",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "_child1",
+        "color": "#4d4d4d",
+        "style": "-"
+      },
+      {
+        "label": "_child3",
+        "color": "#1b7837",
+        "style": "--"
+      },
+      {
+        "label": "_child1",
+        "color": "#1b7837",
+        "style": "-"
+      }
+    ],
+    "ess_axes": [],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "fig_van_anchors",
+    "canvas_inches": [
+      3.375,
+      2.55
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "VAN"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "VAN",
+        "color": "#1b7837",
+        "style": "-"
+      }
+    ],
+    "ess_axes": [],
+    "all_automatic_geometry_checks_pass": true,
+    "retained_line_coordinates_unchanged": true
+  },
+  {
+    "figure": "fig3_efficiency",
+    "canvas_inches": [
+      7.0,
+      2.25
+    ],
+    "outside_text": [],
+    "text_overlaps": [],
+    "legend_hits": [],
+    "annotation_hits": [],
+    "legends": [
+      [
+        "Online TA-MIS (69k)",
+        "Offline Uni-MIS (690k)",
+        "Online Uni-MIS (69k)"
+      ]
+    ],
+    "lines": [
+      {
+        "label": "Online TA-MIS (69k)",
+        "color": "#1b7837",
+        "style": "-"
+      },
+      {
+        "label": "Offline Uni-MIS (690k)",
+        "color": "#4d4d4d",
+        "style": "--"
+      },
+      {
+        "label": "Online Uni-MIS (69k)",
+        "color": "#c85a32",
+        "style": "-"
+      },
+      {
+        "label": "_nolegend_",
+        "color": "#000000",
+        "style": "None"
+      },
+      {
+        "label": "_nolegend_",
+        "color": "#000000",
+        "style": "None"
+      }
+    ],
+    "ess_axes": [
+      {
+        "ylim": [
+          0.0,
+          8.5
+        ],
+        "ticks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    ],
+    "all_automatic_geometry_checks_pass": true
+  }
+]

@@ -39,7 +39,7 @@ ax.plot(s,main[:,0,0],color=green,lw=1.15,ls=(0,(4,2)),zorder=4)
 ax.set(ylabel=r'$\theta_t(s)$',ylim=(-1.4,15.6))
 ax.set_yticks([0,5,10,15])
 ax.legend(handles=[Line2D([],[],color=gray,lw=1.9,label='Exact reference'),
-                   Line2D([],[],color=green,lw=1.15,ls=(0,(4,2)),label='MH-AMIS'),
+                   Line2D([],[],color=green,lw=1.15,ls=(0,(4,2)),label='Uni-MIS'),
                    Patch(facecolor=green,alpha=.18,label='95% bootstrap CI')],
           loc='lower left',bbox_to_anchor=(.43,.10),frameon=False,
           handlelength=2.4,labelspacing=.35,borderaxespad=0)
@@ -63,7 +63,7 @@ for spine in inset.spines.values():spine.set_linewidth(.55)
 ax=axes[1]
 ess_data=np.load(DATA/'ess_mean_bootstrap.npz')
 ess_s=ess_data['s']
-for j,color,ls,name in [(1,gray,'-','Uniform mixture'),(0,green,'-','MH-AMIS')]:
+for j,color,ls,name in [(1,gray,'-','Uni-MIS'),(0,green,'-','Uni-MIS')]:
     low,high=ess_data['ci'][:,:,j]
     ax.fill_between(ess_s,low,high,color=color,alpha=.16,lw=0)
     ax.plot(ess_s,low,color=color,lw=.65,ls=(0,(3,2)))
@@ -71,8 +71,8 @@ for j,color,ls,name in [(1,gray,'-','Uniform mixture'),(0,green,'-','MH-AMIS')]:
     ax.plot(ess_s,ess_data['main'][:,j],color=color,lw=1.2,ls=ls,label=name)
 ax.set(ylabel=r'$\mathrm{ESS}/N$',ylim=(0,1.02))
 ax.set_yticks(np.arange(0,1.01,.2))
-ax.legend(handles=[Line2D([],[],color=green,lw=1.2,label='MH-AMIS'),
-                   Line2D([],[],color=gray,lw=1.2,label='Uniform mixture'),
+ax.legend(handles=[Line2D([],[],color=green,lw=1.2,label='Uni-MIS'),
+                   Line2D([],[],color=gray,lw=1.2,label='Uni-MIS'),
                    Patch(facecolor=green,alpha=.16,label='95% bootstrap CI')],
           loc='upper right',frameon=False,handlelength=2.4,labelspacing=.35)
 

@@ -1,0 +1,38 @@
+{
+  "stats": [
+    {
+      "method": "Uni-MIS",
+      "mean": 3307.500247073684,
+      "std": 375.0742364415855,
+      "n_targets": 100,
+      "sd_ddof": 1
+    },
+    {
+      "method": "Offline Uni-MIS (690k)",
+      "mean": 33094.62141202224,
+      "std": 3769.4767507763445,
+      "n_targets": 100,
+      "sd_ddof": 1
+    },
+    {
+      "method": "TA-MIS",
+      "mean": 66168.25909854544,
+      "std": 4139.616233988208,
+      "n_targets": 100,
+      "sd_ddof": 1
+    }
+  ],
+  "gain_vs_online": 20.005519019110555,
+  "gain_vs_offline": 1.9993659475587349,
+  "uniform_csv_max_difference": [
+    0.0,
+    0.0
+  ],
+  "bootstrap_seed_base": 2026120801,
+  "bootstrap_count": 400,
+  "methods_order": [
+    "TA-MIS",
+    "Uni-MIS",
+    "Offline Uni-MIS (690k)"
+  ]
+}

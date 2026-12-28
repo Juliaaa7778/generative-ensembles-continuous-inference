@@ -102,7 +102,7 @@ axA2.plot(amis_b, amis_m, color=c_mag, ls="-", lw=1.3)
 handles_a = [
     mlines.Line2D([], [], color="gray", ls="none", marker="o", ms=2.8,
                   mfc="none", label="VAN"),
-    mlines.Line2D([], [], color="gray", ls="-",  lw=1.3, label="MH-AMIS"),
+    mlines.Line2D([], [], color="gray", ls="-",  lw=1.3, label="Uni-MIS"),
 ]
 axA.legend(handles=handles_a, loc="center right", frameon=False,
            handlelength=1.5, borderaxespad=0.4)
@@ -132,7 +132,7 @@ legend_b = [
     Line2D([], [], color='#1f77b4', ls='-', lw=1.2, label='$L=16$'),
     Line2D([], [], color='#2ca02c', ls='-', lw=1.2, label='$L=32$'),
     Line2D([], [], color='#d62728', ls='-', lw=1.2, label='$L=64$'),
-    Line2D([], [], color='gray',    ls='-',  lw=1.2, alpha=0.55, label='MH-AMIS'),
+    Line2D([], [], color='gray',    ls='-',  lw=1.2, alpha=0.55, label='Uni-MIS'),
     Line2D([], [], color='gray',    ls='--', lw=1.2, alpha=0.9,  label='Exact'),
     Line2D([], [], color='gray',    marker='o', ls='None', ms=2.8, label='VAN'),
 ]

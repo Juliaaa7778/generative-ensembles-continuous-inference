@@ -34,7 +34,7 @@ def main():
                     color=green, alpha=0.16, lw=0, label="95% bootstrap CI")
     ax.plot(beta, f_ti, color=reference, lw=1.55, ls="-", label="TI reference", zorder=2)
     ax.plot(beta, f_amis, color=green, lw=1.15, ls="--",
-            label="MH-AMIS", zorder=3)
+            label="Uni-MIS", zorder=3)
     ax.set_xlabel(r"$\beta$")
     ax.set_ylabel(r"$f(\beta)$")
     ax.set_xlim(0.4, 2.0)

@@ -36,7 +36,7 @@ for letter,region,ax in zip('ab',['warm','cold'],axes):
         ax.set(xlim=(50,100),ylim=(-.0315,-.0244))
         ax.set_xticks([50,60,70,80,90,100]);ax.set_yticks([-.031,-.029,-.027,-.025])
     ax.legend(handles=[Line2D([],[],color=gray,lw=1.9,label='Exact reference'),
-        Line2D([],[],color=green,lw=1.15,ls=(0,(4,2)),label='MH-AMIS'),
+        Line2D([],[],color=green,lw=1.15,ls=(0,(4,2)),label='Uni-MIS'),
         Patch(facecolor=green,alpha=.18,label='95% bootstrap CI')],loc='upper left',
         bbox_to_anchor=(.035,.995),frameon=False,handlelength=2.4,labelspacing=.35,borderaxespad=0)
     inset=make_inset(ax,[.51,.13,.455,.42])

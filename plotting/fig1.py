@@ -82,7 +82,7 @@ ax_b.set_ylabel(r"$\log\mathcal{Z}\,/\,N$", labelpad=2)
 ax_b.set_xticks([.2, .4, .6, .8, 1.0])
 
 boot64 = bootstrap_columns(DATA / "zero_field/bootstrap/bootstrap_L64_OBC.txt")
-ins_b = inset(ax_b, [.24, .59, .41, .32])
+ins_b = inset(ax_b, [.20, .59, .41, .32])
 ins_b.semilogy(beta64, err64, color=GREEN, lw=1.0)
 ins_b.fill_between(boot64[:, 0], boot64[:, 5], boot64[:, 6],
                    color=GREEN, alpha=.22, lw=0)

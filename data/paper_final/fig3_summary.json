@@ -1,38 +1,35 @@
 {
   "stats": [
     {
-      "method": "Uni-MIS",
+      "method": "Uni-MIS (69k matched)",
       "mean": 3307.500247073684,
-      "std": 375.0742364415855,
+      "std": 373.1941532417356,
       "n_targets": 100,
       "sd_ddof": 1
     },
     {
-      "method": "Offline Uni-MIS (690k)",
+      "method": "Uni-MIS (690k full pool)",
       "mean": 33094.62141202224,
-      "std": 3769.4767507763445,
+      "std": 3750.5820114879443,
       "n_targets": 100,
       "sd_ddof": 1
     },
     {
-      "method": "TA-MIS",
-      "mean": 66168.25909854544,
-      "std": 4139.616233988208,
+      "method": "TA-MIS (69k fresh)",
+      "mean": 66127.73566202175,
+      "std": 4235.517973377083,
       "n_targets": 100,
       "sd_ddof": 1
     }
   ],
-  "gain_vs_online": 20.005519019110555,
-  "gain_vs_offline": 1.9993659475587349,
-  "uniform_csv_max_difference": [
-    0.0,
-    0.0
-  ],
-  "bootstrap_seed_base": 2026120801,
+  "gain_vs_matched": 19.993267036193984,
+  "gain_vs_full_pool": 1.9981414755812739,
   "bootstrap_count": 400,
-  "methods_order": [
-    "TA-MIS",
-    "Uni-MIS",
-    "Offline Uni-MIS (690k)"
-  ]
+  "pilot_per_reference_state": 200,
+  "pilot_total": 13800,
+  "target_count": 100,
+  "budget_per_target": 69000,
+  "mm_iterations": 100,
+  "source_csv_sha256": "064a1f3455404efb838dac32bc3d256eec320f058b28718d44aa9b71514d79f5",
+  "validation_json": "outputs/fig3_m0_200/evidence/final_archive_validation.json"
 }

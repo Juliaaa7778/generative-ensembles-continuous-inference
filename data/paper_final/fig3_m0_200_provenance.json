@@ -1,0 +1,15 @@
+{
+  "m0": 200,
+  "pilot_total": 13800,
+  "targets": 100,
+  "samples_per_target": 69000,
+  "mm_iterations": 100,
+  "bootstrap_replicates_per_target": 400,
+  "source": "outputs/fig3_m0_200/data/fig3_curves_m0_200.csv",
+  "source_sha256": "064a1f3455404efb838dac32bc3d256eec320f058b28718d44aa9b71514d79f5",
+  "validation_status": "PASS",
+  "validation_file": "outputs/fig3_m0_200/evidence/final_archive_validation.json",
+  "note": "TA-MIS curves and ESS summary use the executed fresh-pilot m0=200 experiment. Uni-MIS comparison curves are archived baselines.",
+  "fresh_allocation_sha256": "dba2a3abb6d0a50446fb3db299fb5b013367cae61f8d7de9f33bae1afaa12835",
+  "mean_active_states_from_count_vectors": 2.55
+}

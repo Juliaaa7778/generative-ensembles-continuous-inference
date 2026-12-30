@@ -228,7 +228,7 @@ exec(compile(source,str(path),'exec'),{'__name__':'__main__','__file__':str(path
 # New Fig3, exclusively from prepared bootstrap quantiles / immutable full table.
 apply();fig=plt.figure(figsize=(7,2.25));axes=[fig.add_axes([x/7,.49/2.25,w/7,1.5/2.25]) for x,w in [(.49,1.90),(2.98,1.68),(5.10,1.23)]];fig._main_axes=axes
 a,b,c=axes
-z=np.load(D/'fig3_bootstrap_curves.npz');beta=z['beta'];styles=[(0,G,'Online TA-MIS (69k)','-'),(2,GRAY,'Offline Uni-MIS (690k)','--'),(1,O,'Online Uni-MIS (69k)','-')]
+z=np.load(D/'fig3_bootstrap_curves.npz');beta=z['beta'];styles=[(0,G,'TA-MIS (69k fresh)','-'),(2,GRAY,'Uni-MIS (690k full pool)','--'),(1,O,'Uni-MIS (69k matched)','-')]
 for j,col,lab,ls in styles:
  a.fill_between(beta,z[f'{j}_low'],z[f'{j}_high'],color=col,alpha=.18,lw=0)
  a.plot(beta,z[f'{j}_median'],color=col,lw=1.15,ls=ls,label=lab)
@@ -238,7 +238,7 @@ a.set_ylim(ymin*.12,ymax*1.2)
 a.legend(loc='lower left',handlelength=1.1,handletextpad=.3,borderaxespad=.25,labelspacing=.12,fontsize=8)
 s=json.loads((D/'fig3_summary.json').read_text());means=np.array([r['mean'] for r in s['stats']]);sd=np.array([r['std'] for r in s['stats']])
 b.bar(np.arange(3),means/1e4,yerr=sd/1e4,color=[O,GRAY,G],width=.62,error_kw=dict(lw=.75,capsize=2,capthick=.75),zorder=2)
-b.set_ylim(0,8.5);b.set_xlim(-.6,2.6);b.set_yticks([0,2,4,6,8]);b.set_ylabel(r'ESS ($\times 10^4$)');b.set_xticks([0,1,2],['Online\nUni-MIS\n(69k)','Offline\nUni-MIS\n(690k)','Online\nTA-MIS\n(69k)'])
+b.set_ylim(0,8.5);b.set_xlim(-.6,2.6);b.set_yticks([0,2,4,6,8]);b.set_ylabel(r'ESS ($\times 10^4$)');b.set_xticks([0,1,2],['matched\nUni-MIS\n69k','full pool\nUni-MIS\n690k','fresh\nTA-MIS\n69k']);b.tick_params(axis='x',labelsize=7)
 for i in range(3):b.text(i,(means[i]+sd[i])/1e4+.18,f'{means[i]/1000:.1f}k',ha='center',va='bottom',fontsize=8)
 w=np.load(D/'fresh_allocation.npz');alpha=w['alpha'];anchors=np.load(D/'ising64_alpha.npz')['anchors'].ravel()
 def edges(x):return np.r_[x[0]-(x[1]-x[0])/2,(x[:-1]+x[1:])/2,x[-1]+(x[-1]-x[-2])/2]

@@ -622,24 +622,24 @@
     "annotation_hits": [],
     "legends": [
       [
-        "Online TA-MIS (69k)",
-        "Offline Uni-MIS (690k)",
-        "Online Uni-MIS (69k)"
+        "TA-MIS (69k fresh)",
+        "Uni-MIS (690k full pool)",
+        "Uni-MIS (69k matched)"
       ]
     ],
     "lines": [
       {
-        "label": "Online TA-MIS (69k)",
+        "label": "TA-MIS (69k fresh)",
         "color": "#1b7837",
         "style": "-"
       },
       {
-        "label": "Offline Uni-MIS (690k)",
+        "label": "Uni-MIS (690k full pool)",
         "color": "#4d4d4d",
         "style": "--"
       },
       {
-        "label": "Online Uni-MIS (69k)",
+        "label": "Uni-MIS (69k matched)",
         "color": "#c85a32",
         "style": "-"
       },

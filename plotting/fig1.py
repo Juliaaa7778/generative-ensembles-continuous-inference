@@ -31,9 +31,12 @@ def bootstrap_columns(path):
 apply_style()
 fig, (ax_a, ax_b) = layout("A")
 
-# L=16 PBC panel, in log Z / N units already represented by -beta*f.
-pbc = load_table(DATA / "zero_field/L16_pbc/pbc_free_energy_results.txt")
-beta16, f16, f16_exact = pbc[:, 0], pbc[:, 1], pbc[:, 2]
+# L=16 PBC panel from the final 400-replicate Uni-MIS rerun archive.
+with np.load(DATA / "paper_final/pbc_l16_full_mis.npz") as archive:
+    beta16 = archive["beta"].copy()
+    f16_exact = archive["exact_f"].copy()
+    f16 = archive["estimates"][:, 0].copy()
+    bootstrap_lnz16 = archive["bootstrap_logz"].copy() / 256.0
 lnz16, lnz16_exact = -beta16 * f16, -beta16 * f16_exact
 
 vatd_path = DATA / "zero_field/isinglnZ.npy"
@@ -62,15 +65,21 @@ err16 = np.abs((lnz16_exact - lnz16) / lnz16_exact)
 ins_a = inset(ax_a, [.24, .59, .41, .32])
 ins_a.semilogy(vatd_beta, err_vatd, color=ORANGE, lw=1.0)
 ins_a.semilogy(beta16, err16, color=GREEN, lw=1.0)
-boot16 = bootstrap_columns(DATA / "zero_field/bootstrap/bootstrap_L16_PBC.txt")
-ins_a.fill_between(boot16[:, 0], boot16[:, 5], boot16[:, 6],
+err_boot16 = np.abs((bootstrap_lnz16 - lnz16_exact[None, :]) /
+                    lnz16_exact[None, :])
+boot16_low, boot16_high = np.percentile(err_boot16, [2.5, 97.5], axis=0)
+ins_a.fill_between(beta16, boot16_low, boot16_high,
                    color=GREEN, alpha=.22, lw=0)
 ins_a.set_ylabel("Rel. Error", fontsize=7, labelpad=1)
 ins_a.set_xticks([.5, 1.0])
 
-# L=64 OBC panel, transformed consistently from f(beta) to log Z / N.
-obc = load_table(DATA / "zero_field/L64_observables_2/free_energy_results.txt")
-beta64, f64, f64_exact = obc[:, 0], obc[:, 1], obc[:, 2]
+# L=64 OBC panel from the final Uni-MIS cache, including 400 bootstrap copies.
+with np.load(DATA / "paper_final/ising64_free.npz") as archive:
+    original64 = archive["original"].copy()
+    estimates64 = archive["estimates"].copy()
+    bootstrap_f64 = archive["boot_f"].copy()
+beta64, f64_exact = original64[:, 0], original64[:, 2]
+f64 = estimates64[:, 0]
 lnz64, lnz64_exact = -beta64 * f64, -beta64 * f64_exact
 err64 = np.abs((lnz64_exact - lnz64) / lnz64_exact)
 ax_b.plot(beta64, lnz64_exact, color=GRAY, ls="-", lw=1.5,
@@ -81,15 +90,17 @@ ax_b.set_xlabel(r"$\beta$", labelpad=2)
 ax_b.set_ylabel(r"$\log\mathcal{Z}\,/\,N$", labelpad=2)
 ax_b.set_xticks([.2, .4, .6, .8, 1.0])
 
-boot64 = bootstrap_columns(DATA / "zero_field/bootstrap/bootstrap_L64_OBC.txt")
+err_boot64 = np.abs((bootstrap_f64 - f64_exact[None, :]) /
+                    f64_exact[None, :])
+boot64_low, boot64_high = np.percentile(err_boot64, [2.5, 97.5], axis=0)
 ins_b = inset(ax_b, [.20, .59, .41, .32])
 ins_b.semilogy(beta64, err64, color=GREEN, lw=1.0)
-ins_b.fill_between(boot64[:, 0], boot64[:, 5], boot64[:, 6],
+ins_b.fill_between(beta64, boot64_low, boot64_high,
                    color=GREEN, alpha=.22, lw=0)
 ins_b.set_ylabel("Rel. Error", fontsize=7, labelpad=1)
 ins_b.set_yticks([1e-8, 1e-7, 1e-6])
 ins_b.set_xticks([.25, .5, .75, 1.])
-ins_b.set_ylim(1e-9, 2e-5)
+ins_b.set_ylim(3e-9, 6e-6)
 
 # Match panel (a): place the inset at upper left and its legend at lower right.
 legend_handles, legend_labels = ax_b.get_legend_handles_labels()
